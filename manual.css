@@ -154,3 +154,11 @@ table{font-size:14px}
 .stack td{border:0;padding:2px 0;width:auto}
 .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 }
+/* theme switch: automatic (follows the device), light, dark */
+.theme{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.theme button{width:42px;height:38px;display:grid;place-items:center;border:0;border-radius:9px;background:transparent;color:var(--soft);cursor:pointer}
+.theme button:hover{color:var(--ink)}
+.theme button:focus-visible,.top select:focus-visible,.menu-btn:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.theme button[aria-pressed=true]{background:var(--bg);color:var(--sky);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media(max-width:600px){.brand{font-size:18px}.brand .bt{display:none}.top{gap:8px}.theme button{width:36px}.top select{max-width:118px}}

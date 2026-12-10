@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es" data-nores="Sin resultados. Prueba con otra palabra, por ejemplo QNH, espacio aéreo o widget.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de XCWay</title>
+<meta name="claude:search" content="Manual de usuario de la app XCWay, instrumento de vuelo libre para parapente y ala delta. Tiene índice con búsqueda, capturas anotadas, configuración inicial paso a paso, diagramas de flujo y un mapa de funciones: pantalla de vuelo, vario, mapas, navegación, mangas de competición, espacio aéreo, tráfico, análisis de vuelos, widgets y ajustes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("xcway-manual-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../manual.css">
+</head>
+<body>
+<header class="top">
+  <button class="menu-btn" id="menu-btn" aria-label="Índice y búsqueda"><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0b0d10" stroke="#4fc3f7" stroke-width="2"/><path d="M6 19c4-7 16-7 20 0" fill="none" stroke="#4fc3f7" stroke-width="2.4" stroke-linecap="round"/><path d="M16 9l3 9h-6z" fill="#45d483"/></svg><span><span class="bt">Manual de </span>XCWay</span></a>
+  <span class="sp"></span>
+  <div class="theme" role="group" aria-label="Tema">
+    <button type="button" data-t="auto" title="Automático (como el dispositivo)" aria-label="Tema automático, como el dispositivo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    <button type="button" data-t="light" title="Claro" aria-label="Tema claro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button type="button" data-t="dark" title="Oscuro" aria-label="Tema oscuro"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  </div>
+  <label class="lang-l" for="lang">Idioma</label>
+  <select id="lang" aria-label="Idioma">
+    <option value="../">English</option>
+    <option value="../pt/">Português</option>
+    <option value="" selected>Español</option>
+    <option value="../fr/">Français</option>
+    <option value="../de/">Deutsch</option>
+  </select>
+</header>
+
+<div class="shell">
+<nav class="idx" aria-label="Índice del manual">
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
+    <input id="q" type="search" placeholder="Buscar en el manual  ( / )" autocomplete="off" aria-label="Buscar en el manual">
+  </div>
+  <ul class="results" id="results"></ul>
+  <ul class="toc" id="toc"></ul>
+</nav>
+
+<main>
+<!-- ============ 1 ============ -->
+<section class="ch" id="start">
+  <div class="hero">
+    <div>
+      <h1>Manual de XCWay</h1>
+      <p class="lead">XCWay convierte tu teléfono Android en un instrumento de vuelo libre para parapente y ala delta: vario con sonido, mapa en movimiento, asistente de térmica, navegación y mangas de competición, avisos de espacio aéreo y de tráfico, y un registro de vuelos que repite cada vuelo en 2D y 3D.</p>
+      <p>Gratis, sin anuncios, sin cuenta. Usa el índice de la izquierda o escribe cualquier palabra en la búsqueda: <em>QNH</em>, <em>salida</em>, <em>widget</em>, <em>batería</em>.</p>
+      <div class="chips">
+        <a class="chip g" href="#first-setup"><i></i>Configuración inicial</a>
+        <a class="chip" href="#fly"><i></i>Hacer un vuelo</a>
+        <a class="chip o" href="#task"><i></i>Manga de competición</a>
+        <a class="chip r" href="#trouble"><i></i>Solución de problemas</a>
+      </div>
+      <h2 style="font-size:26px;margin-top:22px">Qué hace la app</h2>
+      <p>El mapa de abajo muestra las ocho áreas de XCWay. Cada una tiene su capítulo en este manual.</p>
+    </div>
+    <figure class="phone land"><img src="../img/landscape.webp" alt="Página XC Libre de XCWay en horizontal: mapa de satélite, altitud, velocidad, vario, radar de tráfico, widget del sol y asistente de térmica" width="1000" height="450"><figcaption style="color:#9aa8b6;padding:6px 6px 0">Una página de XCWay en horizontal: mapa, valores de vuelo, tráfico aéreo, sol y asistente de térmica.</figcaption></figure>
+  </div>
+
+  <figure class="diagram mm">
+    <div class="scroll">
+    <svg viewBox="0 0 1000 470" role="img" aria-label="Mapa de funciones de XCWay: ocho áreas alrededor de la app">
+      <g fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2">
+        <path d="M430 235 C360 235 360 62 290 62"/><path d="M430 235 C370 235 370 177 290 177"/><path d="M430 235 C370 235 370 292 290 292"/><path d="M430 235 C360 235 360 407 290 407"/>
+        <path d="M570 235 C640 235 640 62 710 62"/><path d="M570 235 C630 235 630 177 710 177"/><path d="M570 235 C630 235 630 292 710 292"/><path d="M570 235 C640 235 640 407 710 407"/>
+      </g>
+      <rect x="430" y="200" width="140" height="70" rx="35" fill="#0b0d10" stroke="#4fc3f7" stroke-width="3"/>
+      <text x="500" y="244" text-anchor="middle" font-size="26" font-weight="700" style="fill:#fff">XCWay</text>
+      <g font-size="14">
+        <g><rect x="20" y="20" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="36" y="46" font-size="17" font-weight="700" style="fill:var(--sky)">1 · Volar</text><text x="36" y="68">Vario y sonido, netto, subida media</text><text x="36" y="88">Asistente de térmica, viento, planeo</text></g>
+        <g><rect x="20" y="135" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="36" y="161" font-size="17" font-weight="700" style="fill:var(--sky)">2 · Mapas</text><text x="36" y="183">Topo, satélite, mapas vectoriales offline</text><text x="36" y="203">Mapas de térmicas, anillos de distancia</text></g>
+        <g><rect x="20" y="250" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="36" y="276" font-size="17" font-weight="700" style="fill:var(--sky)">3 · Navegar</text><text x="36" y="298">Waypoints, ir a, rutas</text><text x="36" y="318">Mangas (.xctsk), ventanas de salida</text></g>
+        <g><rect x="20" y="365" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="36" y="391" font-size="17" font-weight="700" style="fill:var(--sky)">4 · Seguridad</text><text x="36" y="413">Avisos de espacio aéreo, tráfico ADS-B</text><text x="36" y="433">Voz, widget de llamada, brújula</text></g>
+        <g><rect x="710" y="20" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="726" y="46" font-size="17" font-weight="700" style="fill:var(--sky)">5 · Grabar</text><text x="726" y="68">Despegue y aterrizaje automáticos</text><text x="726" y="88">Track IGC, carpeta de vuelos</text></g>
+        <g><rect x="710" y="135" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="726" y="161" font-size="17" font-weight="700" style="fill:var(--sky)">6 · Analizar</text><text x="726" y="183">Totales, repetición en 2D y 3D</text><text x="726" y="203">Gráficos, térmicas, puntuación XC</text></g>
+        <g><rect x="710" y="250" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="726" y="276" font-size="17" font-weight="700" style="fill:var(--sky)">7 · Personalizar</text><text x="726" y="298">Páginas y unos 50 widgets</text><text x="726" y="318">Temas, unidades, cinco idiomas</text></g>
+        <g><rect x="710" y="365" width="270" height="84" rx="14" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="726" y="391" font-size="17" font-weight="700" style="fill:var(--sky)">8 · Datos y dispositivos</text><text x="726" y="413">Datos sin conexión, instrumentos Bluetooth</text><text x="726" y="433">Copia de seguridad y restauración</text></g>
+      </g>
+    </svg>
+    </div>
+    <figcaption>XCWay de un vistazo: todo lo que hace la app, en ocho áreas.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ 2 ============ -->
+<section class="ch" id="setup">
+  <h2>Antes del primer vuelo</h2>
+  <p class="lead">Diez minutos en casa, mejor con Wi-Fi, aseguran que XCWay grabe el vuelo, muestre la altitud correcta y funcione sin datos móviles en la montaña.</p>
+
+  <h3 id="first-setup">Configuración inicial, paso a paso</h3>
+  <p>Abre el menú con el botón redondo <span class="k">☰</span> de la esquina inferior derecha de la pantalla de vuelo y luego <span class="path">Configuración → <b>Ajustes</b></span>. Haz estos pasos una vez, en este orden:</p>
+  <div class="side">
+  <ol class="steps">
+    <li><b>Permite la ubicación.</b> Cuando XCWay lo pida, permite el acceso a tu ubicación. Sin él, la barra de estado muestra <em>Sin GPS: falta el permiso de ubicación</em>: toca el mensaje para darlo.</li>
+    <li><b>Déjala funcionar en segundo plano.</b> <span class="path">Ajustes → <b>Detección y grabación del vuelo</b></span>, sección <em>Funcionamiento en segundo plano</em>. Debe poner <em>✓ Ninguna: la grabación sigue con la pantalla apagada.</em> Si aparece una restricción de batería, tócala y quítala. Algunas marcas de teléfono necesitan pasos extra: sigue los <em>Consejos para la marca de tu teléfono</em>. <a href="#background">Más sobre esto</a>.</li>
+    <li><b>Piloto y ala.</b> <span class="path">Ajustes → <b>Piloto y ala</b></span>: tu nombre, el modelo de ala, su identificación y la clase (parapente, ala delta o planeador). Se escriben en cada track IGC, que leen las competiciones y los concursos XC en línea.</li>
+    <li><b>Unidades y pantalla.</b> <span class="path">Ajustes → <b>Unidades</b></span> para altitud, velocidad, velocidad vertical y distancia. <span class="path">Ajustes → <b>Pantalla</b></span> para el idioma, el tema (Negro, Blanco, Blanco de alto contraste), la zona horaria y <em>Mantener la pantalla encendida</em>.</li>
+    <li><b>Altitud.</b> Deja activado <em>QNH automático por GPS en el suelo</em> (<span class="path">Ajustes → <b>Vario y atmósfera</b></span>), o pon el QNH del día o la altitud del despegue. <a href="#baro">Ver Barómetro y QNH</a>.</li>
+    <li><b>La polar de tu ala.</b> <span class="path">Ajustes → <b>Polar del ala</b></span>: tres pares de velocidad y tasa de caída de los datos del ala. Los planeos y las alturas de llegada la usan. <a href="#polar">Cómo</a>.</li>
+    <li><b>Prepara el viaje sin conexión.</b> <span class="path">Ajustes → <b>Datos sin conexión</b></span>: descarga el mapa, el relieve y el espacio aéreo del país donde vuelas. <a href="#offline">Paso a paso</a>.</li>
+    <li><b>Elige dónde se guardan los vuelos</b> (opcional). <span class="path">Ajustes → <b>Carpeta de vuelos</b></span> guarda también cada vuelo en una carpeta que elijas, por ejemplo una sincronizada con la nube.</li>
+    <li><b>Prueba el sonido.</b> <span class="path">Ajustes → <b>Vario acústico</b></span> → <em>Prueba de sonido</em> toca el vario para la subida o el descenso que elijas.</li>
+  </ol>
+  <figure class="shot"><img src="../img/settings1.webp" alt="Lista de ajustes" loading="lazy" width="540" height="1200"><figcaption>Ajustes: cada sección tiene un resumen de una línea.</figcaption></figure>
+  </div>
+  <div class="tip"><b>Consejo</b>Guarda una copia de seguridad cuando todo esté configurado (<span class="path">Ajustes → <b>Copia de seguridad y restauración</b></span>). En un teléfono nuevo recuperas de una vez los ajustes, páginas, waypoints y vuelos.</div>
+
+  <h3 id="background">Grabar con la pantalla apagada</h3>
+  <p>XCWay sigue grabando, pitando y avisando con la pantalla apagada o con otra app abierta. Sin embargo, el ahorro de batería de Android puede pararla y cortar el track a mitad de vuelo. En <span class="path">Ajustes → <b>Detección y grabación del vuelo</b> → Funcionamiento en segundo plano</span> la app te dice si hay una restricción activa y te lleva a la pantalla correcta de Android para quitarla. El enlace <em>Consejos para la marca de tu teléfono (dontkillmyapp.com)</em> explica los interruptores extra que añaden algunos fabricantes.</p>
+</section>
+
+<!-- ============ 3 ============ -->
+<section class="ch" id="screen">
+  <h2>La pantalla de vuelo</h2>
+  <p class="lead">La pantalla de vuelo está hecha de <em>páginas</em>. Cada página es una cuadrícula de widgets (mapa, números, gráficos) que puedes cambiar por completo. XCWay trae tres páginas listas.</p>
+
+  <h3 id="screen-tour">Recorrido por la pantalla</h3>
+  <div class="anno">
+    <figure class="phone">
+      <img src="../img/flight-task.webp" alt="Pantalla de vuelo durante una manga: siguiente baliza Montmin, hora de salida, mapa con la manga, valores de navegación, altitud, vario y velocidad" width="540" height="1200">
+      <span class="dot" style="left:56%;top:2.4%">1</span>
+      <span class="dot" style="left:32%;top:7.5%">2</span>
+      <span class="dot" style="left:84%;top:7.5%">3</span>
+      <span class="dot" style="left:40%;top:30%">4</span>
+      <span class="dot" style="left:76%;top:21%">5</span>
+      <span class="dot" style="left:20%;top:59%">6</span>
+      <span class="dot" style="left:74%;top:60%">7</span>
+      <span class="dot" style="left:50%;top:79%">8</span>
+      <span class="dot" style="left:84%;top:95%">9</span>
+    </figure>
+    <ol class="legend">
+      <li><span><b>Barra de estado.</b> Satélites GPS, origen del barómetro (interno o instrumento Bluetooth), estado del vuelo (<em>NO INICIADO</em>, <em>Esperando el despegue</em>, <em>● REC</em>, <em>ATERRIZADO</em>) y tiempo de vuelo.</span></li>
+      <li><span><b>Siguiente baliza</b> de la manga o de la ruta, con su número (TP 2/6).</span></li>
+      <li><span><b>Cuenta atrás de la salida.</b> Tiempo hasta la siguiente ventana de salida y luego la velocidad necesaria para llegar a tiempo a la salida.</span></li>
+      <li><span><b>Mapa.</b> Tu ala, el track coloreado por la subida, los cilindros de la manga, la ruta optimizada, el espacio aéreo y las térmicas que has volado.</span></li>
+      <li><span><b>Botones del mapa.</b> <span class="k">+</span> <span class="k">−</span> zoom, <span class="k">◉</span> seguir tu posición, <span class="k">◫</span> capas del mapa. <a href="#map-layers">Capas del mapa</a>.</span></li>
+      <li><span><b>Valores de navegación.</b> Distancia y planeo necesario hasta la siguiente baliza y hasta el gol, y tu altura de llegada (en rojo si llegarías por debajo).</span></li>
+      <li><span><b>Flecha de navegación.</b> Apunta a la siguiente baliza, con su distancia.</span></li>
+      <li><span><b>Altitud, vario y velocidad respecto al suelo.</b> Grandes y legibles. La subida sale en verde.</span></li>
+      <li><span><b>Botón de menú ☰.</b> Abre el menú. Puedes arrastrarlo a otra esquina, y su opacidad en vuelo se ajusta en <span class="path">Ajustes → Pantalla</span>.</span></li>
+    </ol>
+  </div>
+
+  <h3 id="menu">El menú</h3>
+  <p>Toca <span class="k">☰</span> para abrir el menú. Está agrupado en <em>Vuelo</em>, <em>Navegación</em>, <em>Páginas</em> y <em>Configuración</em>. En vuelo cambia para mostrar lo que necesitas en ese momento: <em>Terminar el vuelo ya</em>, <em>Volver al despegue</em>, <em>Saltar a la baliza siguiente</em>, <em>Volver a la baliza anterior</em> y <em>Detener la navegación</em>.</p>
+  <div class="shots three">
+    <figure class="shot"><img src="../img/menu1.webp" alt="Menú en el suelo" loading="lazy" width="540" height="1200"><figcaption>En el suelo.</figcaption></figure>
+    <figure class="shot"><img src="../img/menu2.webp" alt="Parte inferior del menú: páginas y configuración" loading="lazy" width="540" height="1200"><figcaption>Páginas y Configuración más abajo.</figcaption></figure>
+    <figure class="shot"><img src="../img/menu-inflight.webp" alt="Menú en vuelo" loading="lazy" width="540" height="1200"><figcaption>En vuelo.</figcaption></figure>
+  </div>
+  <p><em>Salir de XCWay</em>, al final del menú, detiene la grabación, los sensores y el sonido. Salir de la app con el botón de atrás o de inicio de Android no termina un vuelo.</p>
+
+  <h3 id="pages">Cambiar de página</h3>
+  <p>Las páginas listas son <em>Competición (vertical)</em>, <em>Competición (horizontal)</em> y <em>XC Libre (horizontal)</em>. Elige una en el menú, en <em>Páginas</em>. Las páginas horizontales giran la pantalla solas. Para crear tus propias páginas mira <a href="#widgets">Páginas y widgets</a>.</p>
+</section>
+
+<!-- ============ 4 ============ -->
+<section class="ch" id="fly">
+  <h2>Hacer un vuelo</h2>
+  <p class="lead">Pulsa <em>Iniciar vuelo</em> antes de cada vuelo. XCWay espera en el despegue, empieza a grabar cuando despegas y pregunta qué hacer cuando aterrizas.</p>
+
+  <figure class="diagram">
+    <div class="scroll">
+    <svg viewBox="0 0 1200 330" role="img" aria-label="Diagrama del vuelo: no iniciado, iniciar vuelo, esperando el despegue, despegue detectado, volando y grabando, aterrizaje detectado, luego guardar, descartar o seguir volando">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+      <g fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#a2)">
+        <path d="M170 152 H316"/><path d="M490 152 H636"/><path d="M810 152 H956"/>
+        <path d="M95 120 C95 40 725 40 725 116"/>
+        <path d="M1030 184 V256"/><path d="M1110 184 C1140 210 1140 230 1140 256"/>
+        <path d="M985 184 C985 285 900 285 814 285"/>
+        <path d="M725 260 V188"/>
+      </g>
+      <g font-size="15" text-anchor="middle">
+        <rect x="20" y="120" width="150" height="64" rx="14" fill="var(--panel2)" stroke="currentColor" stroke-opacity=".4"/><text x="95" y="157" font-weight="600">No iniciado</text>
+        <rect x="320" y="120" width="170" height="64" rx="14" fill="var(--panel2)" stroke="var(--warn)" stroke-width="2"/><text x="405" y="148" font-weight="600">Esperando</text><text x="405" y="168" font-weight="600">el despegue</text>
+        <rect x="640" y="120" width="170" height="64" rx="14" fill="var(--panel2)" stroke="var(--climb)" stroke-width="2.5"/><text x="725" y="148" font-weight="700">Volando</text><text x="725" y="170" style="fill:var(--sink)" font-weight="700">● REC</text>
+        <rect x="960" y="120" width="200" height="64" rx="14" fill="var(--panel2)" stroke="currentColor" stroke-opacity=".4"/><text x="1060" y="148" font-weight="600">Aterrizaje detectado</text><text x="1060" y="168" font-size="13">mensaje en pantalla</text>
+        <rect x="965" y="260" width="120" height="50" rx="12" fill="none" stroke="var(--climb)" stroke-width="2"/><text x="1025" y="290" font-weight="600">Guardar vuelo</text>
+        <rect x="1095" y="260" width="100" height="50" rx="12" fill="none" stroke="var(--sink)" stroke-width="2"/><text x="1145" y="283" font-weight="600">Descartar</text><text x="1145" y="301" font-weight="600">vuelo</text>
+        <rect x="640" y="262" width="170" height="46" rx="12" fill="none" stroke="currentColor" stroke-opacity=".5"/><text x="725" y="290" font-weight="600">Seguir volando</text>
+      </g>
+      <g font-size="13.5" text-anchor="middle">
+        <text x="243" y="140">Menú →</text><text x="243" y="112">Iniciar vuelo</text>
+        <text x="563" y="112">más rápido que la vel.</text><text x="563" y="130">de despegue 5 s</text>
+        <text x="883" y="112">parado 30 s,</text><text x="883" y="130">o Terminar el vuelo ya</text>
+        <text x="410" y="34">Empezar a grabar ya (hike &amp; fly): sin esperar</text>
+      </g>
+    </svg>
+    </div>
+    <figcaption>Un vuelo de principio a fin. Las velocidades y los tiempos son los valores por defecto y se cambian en Ajustes → Detección y grabación del vuelo.</figcaption>
+  </figure>
+
+  <h3 id="start-flight">Iniciar un vuelo</h3>
+  <div class="side">
+  <ol class="steps">
+    <li>En el despegue, espera a que la barra de estado muestre posición GPS.</li>
+    <li>Abre <span class="k">☰</span> y toca <b>Iniciar vuelo</b>. La barra de estado muestra <em>Esperando el despegue</em>.</li>
+    <li>Despega. Cuando vas más rápido que la velocidad de despegue (12 km/h por defecto) durante 5 segundos, el vuelo empieza: la barra de estado muestra <em>● REC</em> y el tiempo de vuelo corre. Con la voz activada, la app lo anuncia.</li>
+    <li>Vuela. Puedes apagar la pantalla o usar otras apps: la grabación sigue.</li>
+  </ol>
+  <figure class="shot"><img src="../img/menu-waiting.webp" alt="Menú esperando el despegue: empezar a grabar ya, dejar de esperar" loading="lazy" width="540" height="1200"><figcaption>Esperando: empezar ya, o dejar de esperar.</figcaption></figure>
+  </div>
+  <p>Abrir la app o volver a casa en coche nunca inicia un vuelo por sí solo: solo empieza después de <em>Iniciar vuelo</em>. Si quieres que XCWay espere siempre un despegue, pon <span class="path">Ajustes → Detección y grabación del vuelo → <b>Esperar el despegue</b></span> en <em>Siempre</em>.</p>
+
+  <h3 id="hikefly">Hike &amp; fly e inicio manual</h3>
+  <p>Para hike &amp; fly, o para grabar la subida a pie, toca <span class="path">☰ → <b>Empezar a grabar ya</b></span> (<em>No esperar el despegue</em>). La grabación empieza al momento. Si prefieres iniciar y terminar cada vuelo a mano, pon <em>Despegue</em> y <em>Aterrizaje</em> en <em>Manual</em> en <span class="path">Ajustes → Detección y grabación del vuelo</span>.</p>
+
+  <h3 id="landing">Aterrizar y guardar</h3>
+  <p>Cuando llevas 30 segundos parado, XCWay muestra <em>Aterrizaje detectado</em> con tres opciones: <b>Guardar vuelo</b>, <b>Descartar vuelo</b> o <b>Seguir volando</b> (por ejemplo tras un top landing). Sin respuesta, el vuelo se guarda a los 20 segundos, o se descarta si es más corto que el mínimo que has puesto (<em>No guardar vuelos de menos de</em>). Para aterrizar y guardar enseguida, usa <span class="path">☰ → <b>Terminar el vuelo ya</b></span>.</p>
+  <p>Cada vuelo es un <b>track IGC</b>, el archivo estándar de las competiciones y los concursos XC en línea. Lo encuentras en <a href="#logbook">Tracks</a>.</p>
+
+  <h3 id="vario">Vario y sonido</h3>
+  <p>El vario acústico pita más rápido y más agudo cuanto más subes, y da un tono grave en descensos fuertes. Un suave <em>pitido de casi térmica</em> avisa de ascendencia débil justo por debajo del umbral de subida. Todo se ajusta en <span class="path">Ajustes → <b>Vario acústico</b></span>:</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Ajuste</th><th>Qué hace</th><th>Por defecto</th></tr></thead><tbody>
+    <tr><td>Sonido activado · Solo en vuelo</td><td>Silencio en el suelo, antes del despegue y después del aterrizaje</td><td></td></tr>
+    <tr><td>Volumen</td><td>Las teclas de volumen del teléfono también lo cambian (volumen multimedia)</td><td class="nw">80 %</td></tr>
+    <tr><td>Umbral de subida</td><td>Los pitidos empiezan por encima de esta subida</td><td class="nw">0,30 m/s</td></tr>
+    <tr><td>Pitido de casi térmica</td><td>Pitidos suaves en ascendencia débil, justo por debajo del umbral de subida</td><td></td></tr>
+    <tr><td>Umbral de descenso</td><td>El tono de descenso empieza por debajo de este valor</td><td class="nw">−2,5 m/s</td></tr>
+    <tr><td>Frecuencia base · Subida del tono por m/s</td><td>Lo agudo que es el tono y lo rápido que sube con la subida</td><td class="nw">600 Hz · 110 Hz</td></tr>
+    <tr><td>Prueba de sonido</td><td>Toca el vario para una subida o un descenso elegidos con un deslizador</td><td></td></tr>
+  </tbody></table></div>
+  <p>La rapidez con que reacciona el vario y el periodo del vario medio (25 s por defecto) están en <span class="path">Ajustes → <b>Vario y atmósfera</b></span>.</p>
+
+  <h3 id="thermal">Asistente de térmica, térmicas y viento</h3>
+  <p>El widget <b>Asistente de térmica</b> dibuja tus últimos giros a tu alrededor, coloreados por la subida, para ver dónde está el núcleo y entrar en él. Tiene en cuenta la deriva del viento, mantiene el núcleo donde lo encontraste y hace zoom solo (se aleja enseguida cuando hace falta y vuelve a acercarse despacio, para que la imagen no salte). El tamaño del anillo se puede fijar en las opciones del widget.</p>
+  <p>Cada térmica que subes queda en el mapa de vuelo, en su núcleo, como un punto coloreado y dimensionado según la subida media: amarillo pálido para débil, verde y turquesa para fuerte. A partir del zoom 12 la subida aparece escrita al lado. Toca un punto para ver la altura ganada, la subida y hace cuánto la dejaste. Activa o desactiva los puntos en el menú <span class="k">◫</span> de cada mapa.</p>
+  <p>El <b>viento</b> se calcula a partir de tu velocidad respecto al suelo mientras giras. Aparece en los widgets <em>Velocidad del viento</em>, <em>Dirección del viento</em> y <em>Flecha del viento</em>.</p>
+  <figure class="wide" style="max-width:420px"><img src="../img/store-thermals.webp" alt="Mapa de probabilidad de térmicas de thermal.kk7.ch sobre el mapa de vuelo" loading="lazy" width="540" height="960"><figcaption>Mapas de térmicas de thermal.kk7.ch sobre el mapa de vuelo.</figcaption></figure>
+</section>
+
+<!-- ============ 5 ============ -->
+<section class="ch" id="maps">
+  <h2>Mapas</h2>
+  <p class="lead">Cada widget de mapa tiene sus propias capas. Cámbialas con el botón <span class="k">◫</span> del mapa. Los mapas nuevos empiezan con lo elegido en <span class="path">Ajustes → Mapa</span>.</p>
+
+  <h3 id="map-layers">Capas del mapa (el botón ◫)</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Opción</th><th>Qué muestra</th></tr></thead><tbody>
+    <tr><td>Mapa base (este mapa)</td><td>OpenStreetMap, Terreno (OpenTopoMap), Satélite (Esri), Topo (Esri), un mapa vectorial sin conexión o un archivo de mapa importado</td></tr>
+    <tr><td>Estilo del mapa vectorial</td><td>El aspecto de los mapas vectoriales: Mapsforge por defecto, Osmarender, o un tema importado</td></tr>
+    <tr><td>Sombreado (relieve)</td><td>Relieve sombreado. Una versión sin conexión se dibuja a partir del relieve descargado</td></tr>
+    <tr><td>Nombres de lugares</td><td>Nombres de pueblos y lugares sobre las imágenes de satélite</td></tr>
+    <tr><td>Espacios aéreos</td><td>Zonas de espacio aéreo (aspecto en Ajustes → Avisos de espacio aéreo)</td></tr>
+    <tr><td>Mapas de térmicas (thermal.kk7.ch)</td><td>Dónde son probables las térmicas: todo el año, o según la estación y la hora del día</td></tr>
+    <tr><td>Skyways · Puntos calientes de térmicas</td><td>Corredores habituales de térmicas, y puntos calientes desde el zoom 9</td></tr>
+    <tr><td>Anillos de distancia</td><td>Anillos alrededor del despegue cada 5 km (separación en Ajustes → Mapa)</td></tr>
+    <tr><td>Solo sin conexión, todos los mapas</td><td>Ningún uso de red para los mapas, por ejemplo en el extranjero sin datos</td></tr>
+  </tbody></table></div>
+
+  <h3 id="map-settings">Ajustes del mapa</h3>
+  <p><span class="path">Ajustes → <b>Mapa</b></span>: mapa base de los mapas nuevos, <b>Rumbo arriba</b> (el mapa gira para que tu dirección de vuelo quede siempre arriba; desactivado, el norte queda arriba), separación de los anillos de distancia, <em>Ocultar los anillos ya pasados</em>, y cuánto espacio pueden ocupar las cachés de mapas (mapas 2D y vista 3D, 10 GB cada una por defecto, con el botón <em>Borrar</em>).</p>
+
+  <h3 id="offline">Datos sin conexión: preparar un viaje</h3>
+  <p>En la montaña a menudo no hay cobertura. <span class="path">Ajustes → <b>Datos sin conexión</b></span> descarga todo lo de un país antes de salir, mejor en casa con Wi-Fi.</p>
+  <ol class="steps">
+    <li>Abre <span class="path">Ajustes → Datos sin conexión</span>. La pestaña <b>Preparar viaje</b> encuentra el país donde estás, o elige otro <em>País</em>. También hay zonas de vuelo más lejanas (Brasil, Colombia, Nepal, India, Sudáfrica…).</li>
+    <li><b>Mapa:</b> marca el mapa vectorial sin conexión. Los países grandes están divididos: puedes llevarte solo las regiones donde vuelas.</li>
+    <li><b>Relieve:</b> marca las teselas de relieve. Dan la altura sobre el suelo (AGL), el sombreado sin conexión, los límites AGL del espacio aéreo y la vista 3D sin red.</li>
+    <li><b>Espacio aéreo:</b> viene de openAIP, una base de datos mundial gratuita. Crea una cuenta gratis en openaip.net, crea una clave API en tu perfil y pégala una vez en la pestaña <em>Espacio aéreo</em>. Es una descarga pequeña.</li>
+    <li>Toca <b>Descargar todo</b>. Los mapas esperan al Wi-Fi y se muestra el progreso. Todo queda en el teléfono.</li>
+  </ol>
+  <p>Las otras pestañas gestionan cada tipo de datos por separado: <em>Mapas vectoriales</em> (descargar, importar archivos <code>.map</code> y estilos), <em>Relieve</em> (elegir teselas en un mapa o <em>Importar archivos .hgt…</em>), <em>Espacio aéreo</em> (por país, o <em>Importar archivos OpenAir…</em>) y <em>Archivos de mapa</em> (importar <code>.mbtiles</code>, <code>.sqlite</code>, <code>.gemf</code> o <code>.zip</code>).</p>
+  <div class="note"><b>Conviene saber</b>Cada mapa que miras también se guarda en una caché, así que las zonas que ya has visto funcionan después sin red. Los servidores públicos de mapas no permiten descargar zonas enteras; por eso los mapas completos sin conexión usan los mapas vectoriales de arriba.</div>
+</section>
+
+<!-- ============ 6 ============ -->
+<section class="ch" id="nav">
+  <h2>Waypoints, rutas e ir a</h2>
+  <p class="lead"><span class="path">☰ → Navegación → <b>Waypoints y rutas</b></span> tiene tres pestañas: <em>Mapa</em>, <em>Lista</em> y <em>Rutas</em>. Los waypoints se guardan en listas, por ejemplo una por zona de vuelo.</p>
+  <div class="shots three">
+    <figure class="shot"><img src="../img/waypoints-map.webp" alt="Pestaña Mapa de waypoints" loading="lazy" width="540" height="1200"><figcaption>Mapa: pulsación larga para crear un waypoint.</figcaption></figure>
+    <figure class="shot"><img src="../img/waypoints-list.webp" alt="Lista de waypoints por distancia, cada uno con Ir a" loading="lazy" width="540" height="1200"><figcaption>Lista: ordenar, buscar, Ir a.</figcaption></figure>
+    <figure class="shot"><img src="../img/waypoints-routes.webp" alt="Pestaña Rutas con una ruta guardada" loading="lazy" width="540" height="1200"><figcaption>Rutas: volar, editar, invertir.</figcaption></figure>
+  </div>
+
+  <h3 id="waypoints">Añadir e importar waypoints</h3>
+  <ul>
+    <li><b>En el mapa:</b> pulsación larga donde quieras el waypoint, o mueve el mapa hasta dejar el punto bajo la cruz y toca <em>Añadir aquí</em>. Ponle un nombre (o usa el nombre del lugar), una lista y, si quieres, una descripción.</li>
+    <li><b>Desde un archivo:</b> <span class="path">Más → <b>Importar archivo de waypoints como lista nueva…</b></span> lee archivos <code>.cup</code>, <code>.wpt</code> y <code>.gpx</code>.</li>
+    <li><b>Exportar:</b> en el mismo menú <em>Más</em> puedes exportar todas las listas en CUP. <em>Lista nueva…</em> y <em>Gestionar listas…</em> también están ahí.</li>
+    <li>La caja de búsqueda encuentra waypoints y lugares por su nombre. <em>Todas las listas ▾</em> muestra solo una lista.</li>
+  </ul>
+
+  <h3 id="goto">Ir a un punto y volver al despegue</h3>
+  <p>En la pestaña <em>Lista</em> toca <b>Ir a</b> junto a un waypoint. Los widgets de navegación (siguiente punto, distancia, planeo necesario, altura de llegada y flecha) te guían hasta allí, y la app avisa al llegar. En vuelo, <span class="path">☰ → <b>Volver al despegue</b></span> pone el despegue como destino. <span class="path">☰ → <b>Detener la navegación</b></span> la termina.</p>
+
+  <h3 id="routes">Planificar y volar una ruta</h3>
+  <ol class="steps">
+    <li>En la pestaña <em>Mapa</em> toca el botón <b>Planificar una ruta</b> (o <em>Planificar una ruta nueva en el mapa</em> en la pestaña Rutas).</li>
+    <li>Toca los waypoints en el orden en que quieres volarlos. Una pulsación larga, o <em>Añadir aquí</em>, crea un punto nuevo y lo añade. Toca dos veces un punto de la ruta para insertar, mover o quitar. <em>Deshacer</em> anula el último paso.</li>
+    <li>Define a qué distancia cuenta como alcanzado cada punto (por ejemplo 500 m), igual para todos o punto por punto.</li>
+    <li>Guarda la ruta con un nombre.</li>
+    <li>En la pestaña <em>Rutas</em> toca <b>Volar</b>. XCWay te guía al primer punto y pasa al siguiente cuando te acercas. <em>Invertir</em> la vuela al revés. <em>Detener</em> la quita del mapa.</li>
+  </ol>
+</section>
+
+<!-- ============ 7 ============ -->
+<section class="ch" id="task">
+  <h2>Manga de competición</h2>
+  <p class="lead">XCWay vuela mangas race to goal y de tiempo transcurrido, con cilindros, ventanas de salida, hora límite, fin de la sección de velocidad y gol en línea o cilindro. Calcula la ruta optimizada y la distancia a volar.</p>
+
+  <h3 id="task-import">Cargar la manga del día</h3>
+  <p>Abre <span class="path">☰ → Navegación → <b>Manga de competición</b></span>. Lo más rápido es <b>Importar</b> el archivo <code>.xctsk</code> que publica la organización (o que comparte un amigo). También puedes crearla a mano, abajo. Cuando esté lista toca <b>Activar manga</b>. Los widgets de navegación y el mapa siguen entonces la manga.</p>
+  <div class="shots three">
+    <figure class="shot"><img src="../img/task.webp" alt="Manga con balizas, cada una con los tipos TO, SSS, TP, ESS, Goal y un radio" loading="lazy" width="540" height="1200"><figcaption>Balizas con tipo y radio.</figcaption></figure>
+    <figure class="shot"><img src="../img/start-gates.webp" alt="Salida, ventanas de salida, gol y hora límite" loading="lazy" width="540" height="1200"><figcaption>Ventanas de salida, gol y hora límite.</figcaption></figure>
+    <figure class="shot"><img src="../img/saved-tasks.webp" alt="Mangas guardadas en una lista" loading="lazy" width="540" height="1200"><figcaption>Mangas guardadas, una lista por competición.</figcaption></figure>
+  </div>
+
+  <h3 id="task-build">Crear una manga a mano</h3>
+  <ol class="steps">
+    <li>Comprueba que las balizas existen como waypoints (importa el archivo de waypoints de la competición, ver <a href="#waypoints">Waypoints</a>).</li>
+    <li>Toca <b>+ Baliza</b> y elige cada baliza en orden. Usa <span class="k">↑</span> <span class="k">↓</span> para reordenar y <span class="k">✕</span> para quitar.</li>
+    <li>Da a cada una su tipo: <b>TO</b> despegue, <b>SSS</b> inicio de la sección de velocidad, <b>TP</b> baliza, <b>ESS</b> fin de la sección de velocidad, <b>Goal</b> gol. Escribe su <b>radio</b> en metros. La última baliza es el gol, y un punto de tipo despegue se salta al activar la manga.</li>
+    <li>En <b>Salida (SSS)</b> elige <em>Carrera</em> o <em>Tiempo transcurrido</em>, y el sentido: <em>Entrada</em> o <em>Salida</em> del cilindro de salida.</li>
+    <li>Añade las <b>ventanas de salida</b> en hora local, por ejemplo <kbd>13:00, 13:15</kbd>. Sin ventanas la salida está abierta a cualquier hora.</li>
+    <li>Elige el <b>gol</b>: <em>Cilindro</em> (cuenta al entrar) o <em>Línea</em> (perpendicular al último tramo, cruzada en el sentido de la manga).</li>
+    <li>Pon la <b>hora límite</b> de la manga, por ejemplo <kbd>18:30</kbd>.</li>
+    <li>Revisa la <em>Distancia optimizada</em> arriba y toca <b>Activar manga</b>.</li>
+  </ol>
+
+  <h3 id="task-save">Guardar y reutilizar mangas</h3>
+  <p><b>Guardar como…</b> pone la manga en una lista con nombre, por ejemplo una lista por competición, con un nombre como <em>Manga 3</em>. <b>Mangas guardadas</b> muestra las listas. Ahí puedes cargar, recargar, compartir, renombrar o borrar una manga, e importar varios archivos <code>.xctsk</code> a una lista. Cargar una manga sustituye a la que se está volando y reinicia su progreso. <b>Exportar</b> comparte la manga actual como <code>.xctsk</code>. <b>Reiniciar manga</b> empieza de nuevo el progreso, por ejemplo tras un redespegue.</p>
+
+  <h3 id="task-fly">Volar la manga</h3>
+  <p>Antes de la salida, los widgets <em>Cuenta atrás de la salida</em> y <em>Velocidad hasta la salida</em> te dicen cuándo abre la siguiente ventana y a qué velocidad volar para llegar a tiempo a la línea de salida. En vuelo XCWay valida cada baliza, pasa sola a la siguiente y lo anuncia. <span class="path">☰ → <b>Saltar a la baliza siguiente</b></span> y <b>Volver a la baliza anterior</b> lo corrigen a mano. La distancia, el planeo necesario y la altura de llegada se muestran hasta la siguiente baliza, hasta el ESS y hasta el gol, siguiendo la ruta optimizada.</p>
+</section>
+
+<!-- ============ 8 ============ -->
+<section class="ch" id="safety">
+  <h2>Espacio aéreo, tráfico y voz</h2>
+  <p class="lead">XCWay te avisa en pantalla y por voz cuando te acercas o entras en un espacio aéreo, y puede mostrar el tráfico aéreo de internet a tu alrededor. Estos avisos ayudan, pero no sustituyen tus propias comprobaciones.</p>
+
+  <h3 id="airspace">Avisos de espacio aéreo</h3>
+  <p>Primero carga el espacio aéreo (<a href="#offline">Datos sin conexión → Espacio aéreo</a>). Luego ajusta los avisos en <span class="path">Ajustes → <b>Avisos de espacio aéreo</b></span>:</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Ajuste</th><th>Qué hace</th></tr></thead><tbody>
+    <tr><td>Avisos de espacio aéreo solo en vuelo</td><td>Activado: solo después del despegue. Desactivado: también en el suelo</td></tr>
+    <tr><td>Comprobar cada</td><td>Cada cuánto se comprueba tu posición (30 s por defecto)</td></tr>
+    <tr><td>Avisar al entrar en un espacio aéreo</td><td>Un marco rojo en pantalla, repetido mientras estés dentro. Intervalo de repetición, tiempo del mensaje en pantalla y número de avisos por espacio aéreo antes de callarse</td></tr>
+    <tr><td>Avisar cuando un espacio aéreo está cerca</td><td>Cuando estás más cerca que la distancia de aviso horizontal y la vertical</td></tr>
+    <tr><td>Ignorar el espacio aéreo con límite inferior por encima de</td><td>Deja fuera el espacio aéreo superior al que nunca llegas (6000 m por defecto)</td></tr>
+    <tr><td>En los mapas</td><td>Relleno (completo, solo la franja del borde, ninguno), grosor del borde, y dónde aparece el nombre del espacio aéreo en el que estás</td></tr>
+  </tbody></table></div>
+  <p>En el mapa, el nombre de cada espacio aéreo aparece en su centro. Toca un espacio aéreo para resaltarlo y ver sus datos. El widget <em>Proximidad de espacio aéreo</em> muestra <em>Libre</em> en verde, o el espacio aéreo más cercano.</p>
+
+  <h3 id="traffic">Tráfico aéreo (ADS-B y FLARM)</h3>
+  <p>Desactivado por defecto. Actívalo en <span class="path">Ajustes → <b>Tráfico aéreo (ADS-B)</b> → Mostrar tráfico aéreo</span>. XCWay obtiene entonces las aeronaves de tu alrededor de redes abiertas en internet (adsb.lol, adsb.fi u OpenSky Network: <em>Auto</em> las prueba por orden). La zona alrededor de tu posición se envía a esa red.</p>
+  <ul>
+    <li>Widget <b>Radar de tráfico aéreo (ADS-B)</b>: rumbo arriba, con un alcance por widget de 1 a 100 km, y las aeronaves más cercanas con distancia, posición horaria y diferencia de altura.</li>
+    <li><b>Avisos</b> (desactivados, solo en vuelo, siempre) de aeronaves cerca de ti, dentro de la altura de aviso por encima y por debajo.</li>
+    <li><b>FLARM:</b> con un instrumento Bluetooth con FLARM, activa <em>Usar el tráfico FLARM de este dispositivo</em> en Sensores y barómetro para tener el widget <em>Radar FLARM</em>.</li>
+  </ul>
+  <div class="warn"><b>Importante</b>El ADS-B por internet llega con retraso, y muchas aeronaves ligeras, parapentes y planeadores no lo emiten. Sigue mirando siempre a tu alrededor.</div>
+
+  <h3 id="voice">Avisos por voz</h3>
+  <p><span class="path">Ajustes → <b>Voz</b></span> tiene un interruptor general y luego la elección de lo que se dice: despegue y aterrizaje, navegación (balizas, salida, fin de la sección de velocidad, gol, puntos de la ruta, llegada a un punto de Ir a), entrada en un espacio aéreo, espacio aéreo cercano y tráfico aéreo cercano. La voz usa el idioma de la app cuando el teléfono tiene esa voz; si no, inglés.</p>
+
+  <h3 id="call">Widget de llamada telefónica</h3>
+  <p>Un botón grande de llamada a un número que elijas: conductor de recogida, club, rescate o el número de emergencia. Añade el widget <em>Llamada telefónica</em> a una página y pon el número (escrito o de tus contactos) en sus opciones. Un toque siempre pide confirmación, para que un toque con turbulencia o con guantes nunca inicie una llamada. Con <em>Permitir llamadas directas</em> la llamada empieza en cuanto confirmas, si quieres con el altavoz. Sin ello, se abre la app del teléfono con el número listo.</p>
+
+  <h3 id="compass">Brújula</h3>
+  <div class="side">
+  <div>
+  <p><span class="path">☰ → Navegación → <b>Brújula</b></span> muestra una rosa de los vientos movida por el magnetómetro del teléfono. Funciona sin GPS.</p>
+  <ul>
+    <li>Con posición GPS, el bisel muestra dónde está el sol, y dónde sale y se pone hoy, con las horas de salida y puesta del sol.</li>
+    <li>La intensidad del campo magnético en µT: el campo de la Tierra está entre unos 25 y 65 µT, y otros valores indican metal o imanes cerca. Cuando se pida, mueve el teléfono en forma de 8 para calibrar.</li>
+    <li>Tus coordenadas, con <b>Copiar</b> y <b>Compartir</b> (con un enlace de Google Maps): útiles para mandárselas al conductor de recogida.</li>
+  </ul>
+  </div>
+  <figure class="shot"><img src="../img/compass.webp" alt="Brújula con rumbo, sol, salida y puesta del sol, campo magnético y coordenadas" loading="lazy" width="540" height="1200"><figcaption>Brújula con el sol, su salida y su puesta.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 9 ============ -->
+<section class="ch" id="review">
+  <h2>Tracks y análisis de vuelo</h2>
+  <p class="lead"><span class="path">☰ → Vuelo → <b>Tracks y análisis de vuelo</b></span> es tu libro de vuelo. Toca un vuelo para repetirlo en un mapa 2D o 3D, con gráficos, térmicas y puntuación XC.</p>
+
+  <h3 id="logbook">El libro de vuelo</h3>
+  <div class="side">
+  <div>
+  <p>Arriba, <b>Todos los vuelos</b> suma tu vuelo: número de vuelos, tiempo de vuelo, distancia volada, vuelos y tiempo de este año, el vuelo más largo y el más lejano, la altitud máxima y el número de despegues distintos.</p>
+  <p>Debajo están los vuelos. <em>Ordenar por</em> fecha, distancia volada u otros valores, de mayor a menor o al revés. Cada fila muestra la fecha, la duración, el lugar de despegue, el nombre del archivo, la distancia y la altitud máxima.</p>
+  <p><b>Importar</b> (arriba a la derecha) añade archivos <code>.igc</code> de otros instrumentos. También puedes abrir cualquier archivo <code>.igc</code> del teléfono con <em>Abrir con XCWay</em>.</p>
+  </div>
+  <figure class="shot"><img src="../img/logbook.webp" alt="Tracks con totales y lista de vuelos" loading="lazy" width="540" height="1200"><figcaption>Totales y lista de vuelos.</figcaption></figure>
+  </div>
+
+  <h3 id="flight-review">Analizar un vuelo</h3>
+  <p>El análisis del vuelo se abre con el piloto, el ala, las horas de inicio y fin, y los lugares de despegue y aterrizaje, seguidos de estas tarjetas:</p>
+  <ul>
+    <li><b>Resumen:</b> duración, distancia del track, distancia de inicio a fin, altitud máxima y mínima, mejor subida y descenso, velocidad máxima y media, y desnivel total subido.</li>
+    <li><b>Rutas:</b> distancia en línea recta, distancia con 3 balizas, triángulo plano y triángulo FAI, con tramos y puntos. ★ marca la ruta puntuada. Toca una ruta para verla en el mapa.</li>
+    <li><b>Mapa:</b> el track coloreado por ascendencia, altitud o velocidad, con cada térmica numerada. Debajo del mapa, <span class="k">▶</span> repite el vuelo (hasta 100× más rápido) con hora, velocidad respecto al suelo, rumbo, altitud, vario y distancia volada.</li>
+    <li><b>Gráficos:</b> altitud, velocidad respecto al suelo y ascendencia/descenso. Arrastra sobre un gráfico para recorrer el vuelo.</li>
+    <li><b>Térmicas:</b> cada subida con su hora, altura ganada, subida media y duración.</li>
+  </ul>
+  <div class="shots">
+    <figure class="shot"><img src="../img/review-2d.webp" alt="Repetición 2D en mapa de satélite con térmicas numeradas" loading="lazy" width="540" height="1200"><figcaption>Repetición 2D con térmicas numeradas.</figcaption></figure>
+    <figure class="shot"><img src="../img/store-3d.webp" alt="Repetición 3D sobre el relieve real" loading="lazy" width="540" height="960"><figcaption>Repetición 3D sobre el relieve real.</figcaption></figure>
+    <figure class="shot"><img src="../img/review-charts.webp" alt="Gráficos de altitud, velocidad y ascendencia/descenso" loading="lazy" width="540" height="1200"><figcaption>Gráficos con cursor.</figcaption></figure>
+    <figure class="shot"><img src="../img/review-routes.webp" alt="Tarjeta de rutas XC" loading="lazy" width="540" height="1200"><figcaption>Rutas XC y puntos.</figcaption></figure>
+  </div>
+
+  <h3 id="replay3d">La vista 3D</h3>
+  <p>Toca <span class="k">3D</span> en el mapa. El track se dibuja a su altura real sobre el relieve, con una cortina transparente hasta el suelo y etiquetas para el despegue, el aterrizaje y cada térmica. Un dedo gira la vista, dos dedos hacen zoom y la mueven, y el botón <span class="k">N</span> vuelve a poner el norte arriba. <span class="k">◎</span> sigue al ala. En el menú <span class="k">◫</span> elige el mapa sobre el relieve (satélite, topo, OpenStreetMap o tus mapas sin conexión), el color del track, la velocidad de repetición, las térmicas y, en 2D, las rutas optimizadas.</p>
+  <p>La vista 3D necesita internet la primera vez que ves una zona, salvo que el relieve y los mapas de esa zona estén descargados en Datos sin conexión.</p>
+
+  <h3 id="share-flight">Compartir o borrar un vuelo</h3>
+  <p><b>Compartir</b> (arriba a la derecha del análisis) envía el archivo IGC, por ejemplo a un concurso XC o a un amigo. El icono de la papelera junto al nombre del archivo borra el vuelo. Si usas una carpeta de vuelos, XCWay pregunta si quitarlo solo de la app o borrar también el archivo.</p>
+
+  <h3 id="flights-folder">Carpeta de vuelos</h3>
+  <p>Los vuelos siempre se graban primero dentro de la app, para no perder nada si la app se detiene en vuelo. En <span class="path">Ajustes → <b>Carpeta de vuelos</b></span> → <em>Elegir carpeta…</em> eliges una carpeta donde cada vuelo también se guarda al aterrizar, por ejemplo una carpeta sincronizada con la nube o visible desde un PC. <em>Guardar también los vuelos dentro de la app</em> elige entre dos copias o una. <em>Sincronizar ahora</em> copia en los dos sentidos.</p>
+</section>
+
+<!-- ============ 10 ============ -->
+<section class="ch" id="widgets">
+  <h2>Páginas y widgets</h2>
+  <p class="lead">Cada página es tuya para cambiarla: añade widgets, muévelos y cambia su tamaño, cambia los colores y apílalos en capas. Abre <span class="path">☰ → Páginas → <b>Editar páginas y widgets</b></span>.</p>
+
+  <h3 id="editor">Editar una página</h3>
+  <div class="side">
+  <ol class="steps">
+    <li>Abre la página que quieres cambiar y luego <span class="path">☰ → <b>Editar páginas y widgets</b></span>. Aparece una barra de herramientas abajo: <span class="k">+</span> <span class="k">Capas</span> <span class="k">Página…</span> <span class="k">Listo</span>. Arrastra su asa si molesta.</li>
+    <li><b>Mueve</b> un widget arrastrándolo. <b>Cambia su tamaño</b> arrastrando la esquina <span class="k">⤡</span>. Los widgets se ajustan a una cuadrícula de 12 × 20.</li>
+    <li><b>Añade</b> un widget con <span class="k">+</span>. Busca por nombre, o elige en los grupos: Altitud, Vario, Velocidad, Vuelo, Navegación, Gráficos, Tráfico aéreo, Otros.</li>
+    <li><b>Toca</b> un widget para ver sus opciones: color del texto y del fondo, opacidad del fondo (bájala para ver un mapa debajo), tamaño de letra, orden de capas (<em>Delante</em>, <em>Detrás</em>) y <em>Quitar</em>. Algunos widgets tienen opciones extra, por ejemplo el asistente de térmica, el sol, la llamada telefónica y la página web.</li>
+    <li><b>Capas</b> lista todos los widgets de la página de delante a atrás, con ↑ ↓ para reordenar.</li>
+    <li><b>Página…</b> cambia el nombre, pone vertical u horizontal, crea una página nueva, duplica la página (incluso en la otra orientación), la mueve a la izquierda o a la derecha, la vacía o la borra, o restablece todas las páginas.</li>
+    <li>Toca <b>Listo</b>.</li>
+  </ol>
+  <figure class="shot"><img src="../img/editor.webp" alt="Editor de páginas con widgets y asas de tamaño" loading="lazy" width="540" height="1200"><figcaption>Modo edición: arrastra para mover, ⤡ para cambiar el tamaño.</figcaption></figure>
+  </div>
+  <div class="shots three">
+    <figure class="shot"><img src="../img/editor-add.webp" alt="Añadir widget con búsqueda" loading="lazy" width="540" height="1200"><figcaption>Añadir widget, con búsqueda.</figcaption></figure>
+    <figure class="shot"><img src="../img/editor-options.webp" alt="Opciones de un widget" loading="lazy" width="540" height="1200"><figcaption>Opciones del widget.</figcaption></figure>
+    <figure class="shot"><img src="../img/editor-page.webp" alt="Diálogo de página: nombre, orientación, página nueva, duplicar" loading="lazy" width="540" height="1200"><figcaption>Página: nueva, duplicar, orientación.</figcaption></figure>
+  </div>
+
+  <h3 id="widget-list">Todos los widgets</h3>
+  <div class="cat">
+    <div><h4>Altitud</h4><ul><li>Altitud</li><li>Altitud GPS</li><li>Altitud barométrica</li><li>Altura sobre el suelo</li><li>Altura sobre el despegue</li><li>Nivel de vuelo</li><li>Altitud máxima</li><li>QNH</li></ul></div>
+    <div><h4>Vario</h4><ul><li>Vario</li><li>Vario medio</li><li>Vario netto</li><li>Ganancia en térmica</li><li>Subida media en térmica</li><li>Subida / descenso máx.</li></ul></div>
+    <div><h4>Velocidad y viento</h4><ul><li>Velocidad respecto al suelo</li><li>Velocidad aire</li><li>Rumbo</li><li>Planeo</li><li>Velocidad del viento</li><li>Dirección del viento</li></ul></div>
+    <div><h4>Vuelo</h4><ul><li>Tiempo de vuelo</li><li>Distancia al despegue</li><li>Distancia volada</li><li>Distancia XC (optimizada)</li><li>Tiempo hasta la puesta de sol</li><li>Temperatura</li></ul></div>
+    <div><h4>Navegación</h4><ul><li>Siguiente baliza</li><li>Distancia a la siguiente (y a su centro)</li><li>Rumbo a la siguiente</li><li>Planeo necesario hasta la siguiente / el gol</li><li>Altura de llegada a la siguiente / al ESS / al gol</li><li>Tiempo hasta la siguiente</li><li>Distancia al gol / al ESS</li><li>Cuenta atrás de la salida · Velocidad hasta la salida</li></ul></div>
+    <div><h4>Gráficos</h4><ul><li>Mapa</li><li>Columna del vario</li><li>Brújula</li><li>Asistente de térmica</li><li>Gráfico de altitud</li><li>Flecha de navegación</li><li>Flecha del viento</li><li>Sol</li></ul></div>
+    <div><h4>Tráfico aéreo</h4><ul><li>Radar de tráfico aéreo (ADS-B)</li><li>Radar FLARM (dispositivo externo, con FLARM activado)</li></ul></div>
+    <div><h4>Otros</h4><ul><li>Barra de estado</li><li>Proximidad de espacio aéreo</li><li>Posición</li><li>Batería del teléfono</li><li>Llamada telefónica</li><li>Página web</li></ul></div>
+  </div>
+
+  <h3 id="special-widgets">Widgets del sol y de página web</h3>
+  <p><b>Sol:</b> muestra dónde está el sol, girado con tu rumbo como la flecha del viento: en el anillo cuando está en el horizonte, más cerca del centro a medida que sube. Un sol bajo de frente (deslumbramiento que puede ocultar otras alas) sale en el color de aviso. También muestra el tiempo hasta la puesta de sol, o la siguiente salida del sol por la noche.</p>
+  <p><b>Página web:</b> cualquier dirección, por ejemplo una página de seguimiento en directo. Puedes desplazarte, hacer zoom e iniciar sesión como en un navegador, y la sesión se mantiene entre vuelos. Opciones: recarga automática (gasta más datos móviles), compartir tu posición con la página, y la versión de escritorio para sitios cuya versión móvil oculta el mapa.</p>
+</section>
+
+<!-- ============ 11 ============ -->
+<section class="ch" id="settings">
+  <h2>Referencia de ajustes</h2>
+  <p class="lead"><span class="path">☰ → Configuración → <b>Ajustes</b></span>. Todas las secciones en un solo sitio, con su función.</p>
+
+  <h3 id="baro">Barómetro y QNH</h3>
+  <div class="side">
+  <div>
+  <p>La altitud barométrica es mucho más estable que la del GPS, pero hay que ajustarla a la presión del día. Hay tres maneras:</p>
+  <ol class="steps">
+    <li><b>Automática</b> (por defecto): <em>QNH automático por GPS en el suelo</em> en <span class="path">Ajustes → Vario y atmósfera</span> alinea el barómetro con el GPS una vez antes del despegue. <span class="path">Sensores y barómetro</span> muestra cuándo y con qué precisión lo hizo.</li>
+    <li><b>QNH del día:</b> en <span class="path">Ajustes → <b>Sensores y barómetro</b></span> escribe el QNH en hPa y toca <em>Poner QNH</em>.</li>
+    <li><b>Altitud conocida:</b> en el despegue, escribe su altitud en <em>Altitud conocida</em> y toca <em>Calibrar</em>, o usa <em>Calibrar con la altitud GPS actual</em>.</li>
+  </ol>
+  </div>
+  <figure class="shot"><img src="../img/sensors.webp" alt="Sensores y barómetro: estado del GPS, barómetro, presión, altitudes, QNH" loading="lazy" width="540" height="1200"><figcaption>Sensores y barómetro.</figcaption></figure>
+  </div>
+
+  <h3 id="bluetooth">Vario y GPS Bluetooth</h3>
+  <p>XCWay funciona con instrumentos Bluetooth que envían datos NMEA (LK8EX1, LXWP0, PTAS1, XCTRC, POV, BlueFly PRS, GPRMC/GPGGA y FLARM PFLAA, por Bluetooth clásico o BLE).</p>
+  <ol class="steps">
+    <li>Enciende el instrumento y vincúlalo con el teléfono si hace falta.</li>
+    <li><span class="path">Ajustes → <b>Sensores y barómetro</b> → Instrumento externo</span>: activa <em>Usar instrumento externo</em> y toca <em>Buscar dispositivos</em>. Elige el tuyo.</li>
+    <li>Elige qué usar de él: <em>Preferir el barómetro externo</em>, <em>Preferir el GPS externo</em>, <em>Usar el tráfico FLARM de este dispositivo</em>. La barra de estado muestra entonces su barómetro, y su batería aparece mientras está conectado.</li>
+    <li>Si algo parece raro, <em>Datos recibidos (depuración)</em> muestra cada frase que envía el dispositivo y cómo la leyó XCWay. Desactívalo al terminar.</li>
+  </ol>
+
+  <h3 id="polar">Polar del ala</h3>
+  <p>Escribe tres puntos de la polar de velocidad de tu ala (velocidad en km/h y tasa de caída en m/s): <b>tasa de caída mínima</b>, <b>trim</b> y <b>velocidad máxima</b>. Están en el manual del ala o en pruebas publicadas. XCWay muestra el mejor planeo que resulta (por ejemplo <em>planeo 9,1 a 37 km/h</em>) y lo usa para el vario netto, el planeo y las alturas de llegada.</p>
+
+  <h3 id="all-settings">Todas las secciones</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Sección</th><th>Qué se ajusta</th></tr></thead><tbody>
+    <tr><td>Piloto y ala</td><td>Nombre del piloto, modelo de ala, identificación y clase, para la cabecera del archivo IGC</td></tr>
+    <tr><td>Unidades</td><td>Altitud (m, ft), velocidad (km/h, mph, kt, m/s), velocidad vertical (m/s, ft/min), distancia (km, mi, NM)</td></tr>
+    <tr><td>Pantalla</td><td>Idioma (el del teléfono, English, Português, Español, Français, Deutsch: cambia la próxima vez que se abre XCWay), tema (el del teléfono, Negro, Blanco, Blanco de alto contraste), zona horaria del reloj, las ventanas de salida y los tiempos de vuelo, mantener la pantalla encendida, opacidad del botón ☰ en vuelo</td></tr>
+    <tr><td>Vario acústico</td><td>Sonido activado, solo en vuelo, volumen, umbrales de subida y descenso, pitido de casi térmica, tono, prueba de sonido (<a href="#vario">detalles</a>)</td></tr>
+    <tr><td>Vario y atmósfera</td><td>Sensibilidad del vario, periodo del vario medio, QNH automático por GPS en el suelo</td></tr>
+    <tr><td>Sensores y barómetro</td><td>Estado del GPS y del barómetro, QNH y calibración, instrumento Bluetooth (<a href="#baro">QNH</a>, <a href="#bluetooth">Bluetooth</a>)</td></tr>
+    <tr><td>Detección y grabación del vuelo</td><td>Despegue y aterrizaje automáticos o manuales, esperar el despegue (tras Iniciar vuelo, o siempre), velocidad de despegue, tiempo parado para el aterrizaje, tiempo para responder al mensaje de fin de vuelo, duración mínima del vuelo, funcionamiento en segundo plano</td></tr>
+    <tr><td>Carpeta de vuelos</td><td>Una carpeta donde también se guardan los vuelos (<a href="#flights-folder">detalles</a>)</td></tr>
+    <tr><td>Polar del ala</td><td>Tres puntos de la polar (<a href="#polar">detalles</a>)</td></tr>
+    <tr><td>Avisos de espacio aéreo</td><td>Cuándo y cómo se avisa, y el aspecto del espacio aéreo en los mapas (<a href="#airspace">detalles</a>)</td></tr>
+    <tr><td>Mapa</td><td>Mapa base de los mapas nuevos, rumbo arriba, anillos de distancia, tamaño de las cachés (<a href="#map-settings">detalles</a>)</td></tr>
+    <tr><td>Datos sin conexión</td><td>Mapas, relieve y espacio aéreo de un país para usar sin red (<a href="#offline">detalles</a>)</td></tr>
+    <tr><td>Tráfico aéreo (ADS-B)</td><td>Mostrar tráfico, fuente, intervalo de actualización, avisos y altura de aviso, tiempo de los mensajes (<a href="#traffic">detalles</a>)</td></tr>
+    <tr><td>Voz</td><td>Lo que se dice (<a href="#voice">detalles</a>)</td></tr>
+    <tr><td>Copia de seguridad y restauración</td><td>Archivo de copia, restauración, copias automáticas (<a href="#backup">detalles</a>)</td></tr>
+  </tbody></table></div>
+  <div class="shots three">
+    <figure class="shot"><img src="../img/display.webp" alt="Ajustes de pantalla" loading="lazy" width="540" height="1200"><figcaption>Pantalla.</figcaption></figure>
+    <figure class="shot"><img src="../img/detect.webp" alt="Detección y grabación del vuelo" loading="lazy" width="540" height="1200"><figcaption>Detección y grabación del vuelo.</figcaption></figure>
+    <figure class="shot"><img src="../img/airspacew.webp" alt="Avisos de espacio aéreo" loading="lazy" width="540" height="1200"><figcaption>Avisos de espacio aéreo.</figcaption></figure>
+  </div>
+
+  <h3 id="backup">Copia de seguridad y restauración</h3>
+  <ul>
+    <li><b>Guardar archivo de copia…</b> te deja elegir qué entra (ajustes, clave de openAIP, páginas, waypoints y rutas, manga, vuelos) y adónde va el archivo: Drive, correo o un PC. Puedes protegerlo con contraseña. Una contraseña olvidada no se puede recuperar.</li>
+    <li><b>Abrir archivo de copia…</b> restaura desde un archivo, por ejemplo en un teléfono nuevo.</li>
+    <li><b>Copias automáticas</b>: se hacen desde cada 6 horas hasta una vez al mes, en una carpeta que elijas o dentro de la app, guardando las últimas copias. Se hacen mientras usas la app, nunca durante un vuelo, y cada copia se puede restaurar desde la lista.</li>
+  </ul>
+  <div class="note"><b>No entra en la copia</b>El espacio aéreo, el relieve y los archivos de mapas sin conexión: vuelve a descargarlos en Datos sin conexión, o guárdalos aparte.</div>
+</section>
+
+<!-- ============ 12 ============ -->
+<section class="ch" id="trouble">
+  <h2>Solución de problemas</h2>
+  <p class="lead">Respuestas rápidas a los problemas más habituales.</p>
+
+  <h3 id="t-gps">"Sin GPS" en la barra de estado</h3>
+  <p><em>Falta el permiso de ubicación</em> o <em>la ubicación está desactivada</em>: toca el mensaje para arreglarlo. <em>Sin señal GPS</em>: espera un minuto con el cielo despejado. El sonido del vario está limitado hasta tener posición.</p>
+
+  <h3 id="t-stopped">El track se corta a mitad de vuelo</h3>
+  <p>Un ahorro de batería detuvo la app. Mira <a href="#background">Grabar con la pantalla apagada</a> y quita la restricción a XCWay.</p>
+
+  <h3 id="t-alt">La altitud está mal</h3>
+  <p>Ajusta el barómetro: QNH del día, una altitud conocida o el GPS (<a href="#baro">Barómetro y QNH</a>). La altura sobre el suelo necesita las teselas de relieve (<a href="#offline">Datos sin conexión</a>).</p>
+
+  <h3 id="t-noflight">No se grabó ningún vuelo</h3>
+  <p>¿Pulsaste <em>Iniciar vuelo</em>? Sin eso XCWay no inicia un vuelo, salvo que <em>Esperar el despegue</em> esté en <em>Siempre</em>. Comprueba también que el despegue no esté en <em>Manual</em> y que el vuelo fuera más largo que el mínimo para guardar.</p>
+
+  <h3 id="t-map">El mapa sale vacío en la montaña</h3>
+  <p>No hay red. Descarga el mapa sin conexión de la zona antes del viaje (<a href="#offline">Datos sin conexión</a>) y elígelo como mapa base en el menú <span class="k">◫</span>.</p>
+
+  <h3 id="t-airspace">No hay avisos de espacio aéreo</h3>
+  <p>Comprueba que el espacio aéreo esté cargado (<em>Datos sin conexión → Espacio aéreo</em>), que los avisos estén activados en <em>Avisos de espacio aéreo</em>, y que <em>solo en vuelo</em> sea lo que quieres. Los avisos hablados necesitan también la <em>Voz</em> activada.</p>
+
+  <h3 id="t-sound">El vario no suena</h3>
+  <p>Comprueba <em>Sonido activado</em> y <em>Solo en vuelo</em> en Vario acústico, y el volumen multimedia del teléfono (las teclas de volumen lo cambian). Usa la <em>Prueba de sonido</em> para oírlo en el suelo.</p>
+
+  <h3 id="about">Acerca de XCWay</h3>
+  <p>XCWay es gratis, sin anuncios y sin cuenta, desarrollado por João Duarte. Si te gusta, <em>Invítame a un café</em> arriba en el menú (o una donación en cripto) ayuda a mantener las actualizaciones. <em>Valorar</em> y <em>Compartir la app</em> también están en el menú.</p>
+  <p class="foot">Manual de XCWay · Español · Capturas de XCWay versión 1.0, con la app en inglés. Datos de mapas © colaboradores de OpenStreetMap, OpenTopoMap, Esri; mapas de térmicas © thermal.kk7.ch; espacio aéreo © openAIP.</p>
+</section>
+</main>
+</div>
+<script src="../manual.js"></script>
+</body>
+</html>

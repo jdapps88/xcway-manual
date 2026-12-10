@@ -55,6 +55,17 @@ document.addEventListener('click',e=>{
 });
 for(const b of $$('[data-go]'))b.addEventListener('click',()=>{q.value=b.dataset.go;openNav(true);search();q.focus();});
 
+// 3b. theme: automatic (device), light or dark, remembered in this browser
+const KEY='xcway-manual-theme', root=document.documentElement, tb=$$('.theme button');
+const setTheme=t=>{
+  if(t==='light'||t==='dark')root.dataset.theme=t;else delete root.dataset.theme;
+  for(const b of tb)b.setAttribute('aria-pressed',String(b.dataset.t===(t||'auto')));
+  try{t&&t!=='auto'?localStorage.setItem(KEY,t):localStorage.removeItem(KEY);}catch(e){}
+};
+let saved='auto';try{saved=localStorage.getItem(KEY)||'auto';}catch(e){}
+setTheme(saved);
+for(const b of tb)b.addEventListener('click',()=>setTheme(b.dataset.t));
+
 // 4. language menu: each translation lives in its own folder (pt/, es/, fr/, de/) with the same files
 $('#lang').addEventListener('change',e=>{const v=e.target.value;if(v)location.href=v;});
 

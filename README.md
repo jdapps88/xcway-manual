@@ -20,15 +20,24 @@ User manual for **XCWay**, a free flight instrument for paragliding and hang gli
 
 ## Languages
 
-English. Português, Español, Français and Deutsch will follow, each in its own folder (`pt/`, `es/`, `fr/`, `de/`) with its own `index.html`, sharing `manual.css`, `manual.js` and `img/`.
+| Language | Address |
+|---|---|
+| English | https://jdapps88.github.io/xcway-manual/ |
+| Português | https://jdapps88.github.io/xcway-manual/pt/ |
+| Español | https://jdapps88.github.io/xcway-manual/es/ |
+| Français | https://jdapps88.github.io/xcway-manual/fr/ |
+| Deutsch | https://jdapps88.github.io/xcway-manual/de/ |
+
+Each language is its own `index.html` in its folder, sharing `manual.css`, `manual.js` and `img/`. The menu at the top switches language and theme (automatic, light or dark; the choice is remembered in the browser).
 
 ## Files
 
 | Path | What it is |
 |---|---|
 | `index.html` | The manual (English) |
+| `pt/`, `es/`, `fr/`, `de/` | The manual in Portuguese, Spanish, French and German |
 | `manual.css` | Shared style |
-| `manual.js` | Shared index, search and language menu |
+| `manual.js` | Shared index, search, language menu and theme switch |
 | `img/` | Screenshots (WebP) |
 
 It is a static site served by GitHub Pages: no build step.
