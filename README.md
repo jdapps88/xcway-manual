@@ -38,6 +38,6 @@ Each language is its own `index.html` in its folder, sharing `manual.css`, `manu
 | `pt/`, `es/`, `fr/`, `de/` | The manual in Portuguese, Spanish, French and German |
 | `manual.css` | Shared style |
 | `manual.js` | Shared index, search, language menu and theme switch |
-| `img/` | Screenshots (WebP) |
+| `img/en`, `img/pt`, `img/es`, `img/fr`, `img/de` | Screenshots of the app in each language (white theme) |
 
 It is a static site served by GitHub Pages: no build step.

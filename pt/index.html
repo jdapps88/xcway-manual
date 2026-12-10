@@ -8,12 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem("xcway-manual-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
 <link rel="stylesheet" href="../manual.css">
 </head>
 <body>
 <header class="top">
   <button class="menu-btn" id="menu-btn" aria-label="Índice e pesquisa"><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <a class="brand" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0b0d10" stroke="#4fc3f7" stroke-width="2"/><path d="M6 19c4-7 16-7 20 0" fill="none" stroke="#4fc3f7" stroke-width="2.4" stroke-linecap="round"/><path d="M16 9l3 9h-6z" fill="#45d483"/></svg><span><span class="bt">Manual do </span>XCWay</span></a>
+  <a class="brand" href="#start"><img src="../img/icon.webp" alt="" width="32" height="32"><span><span class="bt">Manual do </span>XCWay</span></a>
   <span class="sp"></span>
   <div class="theme" role="group" aria-label="Tema">
     <button type="button" data-t="auto" title="Automático (como o dispositivo)" aria-label="Tema automático, como o dispositivo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
@@ -57,7 +59,7 @@
       <h2 style="font-size:26px;margin-top:22px">O que a app faz</h2>
       <p>O mapa abaixo mostra as oito áreas do XCWay. Cada uma tem o seu capítulo neste manual.</p>
     </div>
-    <figure class="phone land"><img src="../img/landscape.webp" alt="Página XC Livre do XCWay na horizontal: mapa de satélite, altitude, velocidade, vario, radar de tráfego, widget do sol e assistente de térmica" width="1000" height="450"><figcaption style="color:#9aa8b6;padding:6px 6px 0">Uma página do XCWay na horizontal: mapa, valores de voo, tráfego aéreo, sol e assistente de térmica.</figcaption></figure>
+    <figure class="phone land"><img src="../img/pt/landscape.webp" alt="Página XC Livre do XCWay na horizontal: mapa de satélite, altitude, velocidade, vario, radar de tráfego, widget do sol e assistente de térmica" width="1000" height="450"><figcaption style="color:#9aa8b6;padding:6px 6px 0">Uma página do XCWay na horizontal: mapa, valores de voo, tráfego aéreo, sol e assistente de térmica.</figcaption></figure>
   </div>
 
   <figure class="diagram mm">
@@ -81,6 +83,7 @@
       </g>
     </svg>
     </div>
+    <div class="mob mmc"><div><b>1 · Voar</b><span>Vario e som, netto, subida média</span><span>Assistente de térmica, vento, planeio</span></div><div><b>2 · Mapas</b><span>Topo, satélite, mapas vetoriais offline</span><span>Mapas de térmicas, anéis de distância</span></div><div><b>3 · Navegar</b><span>Waypoints, ir para, rotas</span><span>Provas (.xctsk), janelas de partida</span></div><div><b>4 · Segurança</b><span>Avisos de espaço aéreo, tráfego ADS-B</span><span>Voz, widget de chamada, bússola</span></div><div><b>5 · Gravar</b><span>Descolagem e aterragem automáticas</span><span>Registo IGC, pasta dos voos</span></div><div><b>6 · Analisar</b><span>Totais, repetição em 2D e 3D</span><span>Gráficos, térmicas, pontuação XC</span></div><div><b>7 · Personalizar</b><span>Páginas e cerca de 50 widgets</span><span>Temas, unidades, cinco línguas</span></div><div><b>8 · Dados e aparelhos</b><span>Dados offline, instrumentos Bluetooth</span><span>Cópia de segurança e restauro</span></div></div><!--mob-->
     <figcaption>O XCWay num relance: tudo o que a app faz, em oito áreas.</figcaption>
   </figure>
 </section>
@@ -104,7 +107,7 @@
     <li><b>Escolha onde ficam os voos</b> (opcional). <span class="path">Definições → <b>Pasta dos voos</b></span> guarda também cada voo numa pasta à sua escolha, por exemplo uma sincronizada com a nuvem.</li>
     <li><b>Experimente o som.</b> <span class="path">Definições → <b>Vario sonoro</b></span> → <em>Teste de som</em> toca o vario para a subida ou descida que escolher.</li>
   </ol>
-  <figure class="shot"><img src="../img/settings1.webp" alt="Lista das definições" loading="lazy" width="540" height="1200"><figcaption>Definições: cada secção tem um resumo de uma linha.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/settings1.webp" alt="Lista das definições" loading="lazy" width="540" height="1200"><figcaption>Definições: cada secção tem um resumo de uma linha.</figcaption></figure>
   </div>
   <div class="tip"><b>Dica</b>Guarde uma cópia de segurança quando tudo estiver configurado (<span class="path">Definições → <b>Cópia de segurança e restauro</b></span>). Num telemóvel novo recupera de uma vez as definições, páginas, waypoints e voos.</div>
 
@@ -120,16 +123,16 @@
   <h3 id="screen-tour">Visita ao ecrã</h3>
   <div class="anno">
     <figure class="phone">
-      <img src="../img/flight-task.webp" alt="Ecrã de voo durante uma prova: próxima baliza Montmin, hora da partida, mapa com a prova, valores de navegação, altitude, vario e velocidade" width="540" height="1200">
-      <span class="dot" style="left:56%;top:2.4%">1</span>
-      <span class="dot" style="left:32%;top:7.5%">2</span>
-      <span class="dot" style="left:84%;top:7.5%">3</span>
-      <span class="dot" style="left:40%;top:30%">4</span>
-      <span class="dot" style="left:76%;top:21%">5</span>
-      <span class="dot" style="left:20%;top:59%">6</span>
-      <span class="dot" style="left:74%;top:60%">7</span>
-      <span class="dot" style="left:50%;top:79%">8</span>
-      <span class="dot" style="left:84%;top:95%">9</span>
+      <img src="../img/pt/flight-task.webp" alt="Ecrã de voo durante uma prova: próxima baliza Montmin, hora da partida, mapa com a prova, valores de navegação, altitude, vario e velocidade" width="540" height="1200">
+      <span class="dot" style="left:56%;top:2.5%">1</span>
+      <span class="dot" style="left:38%;top:8%">2</span>
+      <span class="dot" style="left:75%;top:7.5%">3</span>
+      <span class="dot" style="left:40%;top:50%">4</span>
+      <span class="dot" style="left:78%;top:37%">5</span>
+      <span class="dot" style="left:49.5%;top:19.5%">6</span>
+      <span class="dot" style="left:94%;top:14%">7</span>
+      <span class="dot" style="left:33.5%;top:88.5%">8</span>
+      <span class="dot" style="left:92%;top:93%">9</span>
     </figure>
     <ol class="legend">
       <li><span><b>Barra de estado.</b> Satélites GPS, origem do barómetro (interno ou instrumento Bluetooth), estado do voo (<em>NÃO INICIADO</em>, <em>À espera da descolagem</em>, <em>● REC</em>, <em>ATERROU</em>) e tempo de voo.</span></li>
@@ -147,10 +150,11 @@
   <h3 id="menu">O menu</h3>
   <p>Toque em <span class="k">☰</span> para abrir o menu. Está organizado em <em>Voo</em>, <em>Navegação</em>, <em>Páginas</em> e <em>Configuração</em>. Em voo muda para mostrar o que precisa nesse momento: <em>Terminar o voo já</em>, <em>Voltar à descolagem</em>, <em>Saltar para a baliza seguinte</em>, <em>Voltar à baliza anterior</em> e <em>Parar a navegação</em>.</p>
   <div class="shots three">
-    <figure class="shot"><img src="../img/menu1.webp" alt="Menu no chão" loading="lazy" width="540" height="1200"><figcaption>No chão.</figcaption></figure>
-    <figure class="shot"><img src="../img/menu2.webp" alt="Parte de baixo do menu: páginas e configuração" loading="lazy" width="540" height="1200"><figcaption>Páginas e Configuração mais abaixo.</figcaption></figure>
-    <figure class="shot"><img src="../img/menu-inflight.webp" alt="Menu em voo" loading="lazy" width="540" height="1200"><figcaption>Em voo.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/menu1.webp" alt="Menu no chão" loading="lazy" width="540" height="1200"><figcaption>No chão.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/menu2.webp" alt="Parte de baixo do menu: páginas e configuração" loading="lazy" width="540" height="1200"><figcaption>Páginas e Configuração mais abaixo.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/menu-inflight.webp" alt="Menu em voo" loading="lazy" width="540" height="1200"><figcaption>Em voo.</figcaption></figure>
   </div>
+  <p><em>Manual</em>, em <em>Configuração</em> logo a seguir a <em>Definições</em>, abre este manual no navegador.</p>
   <p><em>Sair do XCWay</em>, no fim do menu, para a gravação, os sensores e o som. Sair da app com o botão de voltar ou o botão inicial do Android não termina um voo.</p>
 
   <h3 id="pages">Mudar de página</h3>
@@ -190,6 +194,7 @@
       </g>
     </svg>
     </div>
+    <div class="mob flow"><ol><li class="s">Não iniciado</li><li class="e">Menu → Iniciar voo</li><li class="s w">À espera da descolagem</li><li class="e">acima da velocidade de descolagem 5 s</li><li class="s c">Em voo <em>● REC</em></li><li class="e">parado 30 s, ou Terminar o voo já</li><li class="s">Aterragem detetada<small>mensagem no ecrã</small></li></ol><div class="outs"><span class="g">Guardar voo</span><span class="r">Descartar voo</span><span>Continuar a voar</span></div><p>Começar a gravar já (hike &amp; fly): sem esperar</p></div><!--mob-->
     <figcaption>Um voo do início ao registo. As velocidades e os tempos são os valores de origem e mudam-se em Definições → Deteção e gravação do voo.</figcaption>
   </figure>
 
@@ -201,7 +206,7 @@
     <li>Descole. Quando estiver acima da velocidade de descolagem (12 km/h de origem) durante 5 segundos, o voo começa: a barra de estado mostra <em>● REC</em> e o tempo de voo começa a contar. Com a voz ligada, a app anuncia-o.</li>
     <li>Voe. Pode desligar o ecrã ou usar outras apps: a gravação continua.</li>
   </ol>
-  <figure class="shot"><img src="../img/menu-waiting.webp" alt="Menu à espera da descolagem: começar a gravar já, deixar de esperar" loading="lazy" width="540" height="1200"><figcaption>À espera: começar já, ou deixar de esperar.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/menu-waiting.webp" alt="Menu à espera da descolagem: começar a gravar já, deixar de esperar" loading="lazy" width="540" height="1200"><figcaption>À espera: começar já, ou deixar de esperar.</figcaption></figure>
   </div>
   <p>Abrir a app ou conduzir para casa nunca inicia um voo sozinho: só começa depois de <em>Iniciar voo</em>. Se quiser que o XCWay espere sempre por uma descolagem, ponha <span class="path">Definições → Deteção e gravação do voo → <b>Esperar pela descolagem</b></span> em <em>Sempre</em>.</p>
 
@@ -229,7 +234,7 @@
   <p>O widget <b>Assistente de térmica</b> desenha as suas últimas voltas à sua volta, coloridas pela subida, para ver onde está o núcleo e entrar nele. Tem em conta a deriva do vento, mantém o núcleo onde o encontrou e faz zoom sozinho (afasta logo que é preciso e volta a aproximar devagar, para a imagem não saltar). O tamanho do anel pode ser fixado nas opções do widget.</p>
   <p>Cada térmica que sobe fica no mapa de voo, no núcleo, como um ponto colorido e dimensionado pela subida média: amarelo-claro para fraca, verde, e azul-petróleo para forte. A partir do zoom 12 a subida aparece escrita ao lado. Toque num ponto para ver a altura ganha, a subida e há quanto tempo a deixou. Ligue ou desligue os pontos no menu <span class="k">◫</span> de cada mapa.</p>
   <p>O <b>vento</b> é calculado pela velocidade ao solo enquanto faz voltas. Aparece nos widgets <em>Velocidade do vento</em>, <em>Direção do vento</em> e <em>Seta do vento</em>.</p>
-  <figure class="wide" style="max-width:420px"><img src="../img/store-thermals.webp" alt="Mapa de probabilidade de térmicas do thermal.kk7.ch no mapa de voo" loading="lazy" width="540" height="960"><figcaption>Mapas de térmicas do thermal.kk7.ch no mapa de voo.</figcaption></figure>
+  <figure class="wide" style="max-width:420px"><img src="../img/pt/thermals.webp" alt="Mapa de probabilidade de térmicas do thermal.kk7.ch no mapa de voo" loading="lazy" width="540" height="1200"><figcaption>Mapas de térmicas do thermal.kk7.ch no mapa de voo.</figcaption></figure>
 </section>
 
 <!-- ============ 5 ============ -->
@@ -271,9 +276,9 @@
   <h2>Waypoints, rotas e ir para</h2>
   <p class="lead"><span class="path">☰ → Navegação → <b>Waypoints e rotas</b></span> tem três separadores: <em>Mapa</em>, <em>Lista</em> e <em>Rotas</em>. Os waypoints ficam em listas, por exemplo uma por local de voo.</p>
   <div class="shots three">
-    <figure class="shot"><img src="../img/waypoints-map.webp" alt="Separador Mapa dos waypoints" loading="lazy" width="540" height="1200"><figcaption>Mapa: toque longo para criar um waypoint.</figcaption></figure>
-    <figure class="shot"><img src="../img/waypoints-list.webp" alt="Lista de waypoints por distância, cada um com Ir para" loading="lazy" width="540" height="1200"><figcaption>Lista: ordenar, procurar, Ir para.</figcaption></figure>
-    <figure class="shot"><img src="../img/waypoints-routes.webp" alt="Separador Rotas com uma rota guardada" loading="lazy" width="540" height="1200"><figcaption>Rotas: voar, editar, inverter.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/waypoints-map.webp" alt="Separador Mapa dos waypoints" loading="lazy" width="540" height="1200"><figcaption>Mapa: toque longo para criar um waypoint.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/waypoints-list.webp" alt="Lista de waypoints por distância, cada um com Ir para" loading="lazy" width="540" height="1200"><figcaption>Lista: ordenar, procurar, Ir para.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/waypoints-routes.webp" alt="Separador Rotas com uma rota guardada" loading="lazy" width="540" height="1200"><figcaption>Rotas: voar, editar, inverter.</figcaption></figure>
   </div>
 
   <h3 id="waypoints">Adicionar e importar waypoints</h3>
@@ -305,9 +310,9 @@
   <h3 id="task-import">Carregar a prova do dia</h3>
   <p>Abra <span class="path">☰ → Navegação → <b>Prova de competição</b></span>. O mais rápido é <b>Importar</b> o ficheiro <code>.xctsk</code> que a organização publica (ou que um amigo partilha). Também a pode criar à mão, abaixo. Quando estiver pronta toque em <b>Ativar a prova</b>. Os widgets de navegação e o mapa passam a seguir a prova.</p>
   <div class="shots three">
-    <figure class="shot"><img src="../img/task.webp" alt="Prova com balizas, cada uma com os tipos TO, SSS, TP, ESS, Goal e um raio" loading="lazy" width="540" height="1200"><figcaption>Balizas com tipo e raio.</figcaption></figure>
-    <figure class="shot"><img src="../img/start-gates.webp" alt="Partida, janelas de partida, meta e hora limite" loading="lazy" width="540" height="1200"><figcaption>Janelas de partida, meta e hora limite.</figcaption></figure>
-    <figure class="shot"><img src="../img/saved-tasks.webp" alt="Provas guardadas numa lista" loading="lazy" width="540" height="1200"><figcaption>Provas guardadas, uma lista por competição.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/task.webp" alt="Prova com balizas, cada uma com os tipos TO, SSS, TP, ESS, Goal e um raio" loading="lazy" width="540" height="1200"><figcaption>Balizas com tipo e raio.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/start-gates.webp" alt="Partida, janelas de partida, meta e hora limite" loading="lazy" width="540" height="1200"><figcaption>Janelas de partida, meta e hora limite.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/saved-tasks.webp" alt="Provas guardadas numa lista" loading="lazy" width="540" height="1200"><figcaption>Provas guardadas, uma lista por competição.</figcaption></figure>
   </div>
 
   <h3 id="task-build">Criar uma prova à mão</h3>
@@ -371,7 +376,7 @@
     <li>As suas coordenadas, com <b>Copiar</b> e <b>Partilhar</b> (com um link do Google Maps): úteis para enviar ao condutor de recolha.</li>
   </ul>
   </div>
-  <figure class="shot"><img src="../img/compass.webp" alt="Bússola com rumo, sol, nascer e pôr do sol, campo magnético e coordenadas" loading="lazy" width="540" height="1200"><figcaption>Bússola com sol, nascer e pôr do sol.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/compass.webp" alt="Bússola com rumo, sol, nascer e pôr do sol, campo magnético e coordenadas" loading="lazy" width="540" height="1200"><figcaption>Bússola com sol, nascer e pôr do sol.</figcaption></figure>
   </div>
 </section>
 
@@ -387,7 +392,7 @@
   <p>Por baixo estão os voos. <em>Ordenar por</em> data, distância voada ou outros valores, do maior ou do menor. Cada linha mostra a data, a duração, o local de descolagem, o nome do ficheiro, a distância e a altitude máxima.</p>
   <p><b>Importar</b> (canto superior direito) junta ficheiros <code>.igc</code> de outros instrumentos. Também pode abrir qualquer ficheiro <code>.igc</code> do telemóvel com <em>Abrir com o XCWay</em>.</p>
   </div>
-  <figure class="shot"><img src="../img/logbook.webp" alt="Registos de voo com totais e lista de voos" loading="lazy" width="540" height="1200"><figcaption>Totais e lista de voos.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/logbook.webp" alt="Registos de voo com totais e lista de voos" loading="lazy" width="540" height="1200"><figcaption>Totais e lista de voos.</figcaption></figure>
   </div>
 
   <h3 id="flight-review">Analisar um voo</h3>
@@ -400,10 +405,10 @@
     <li><b>Térmicas:</b> cada subida com hora, altura ganha, subida média e duração.</li>
   </ul>
   <div class="shots">
-    <figure class="shot"><img src="../img/review-2d.webp" alt="Repetição 2D num mapa de satélite com térmicas numeradas" loading="lazy" width="540" height="1200"><figcaption>Repetição 2D com térmicas numeradas.</figcaption></figure>
-    <figure class="shot"><img src="../img/store-3d.webp" alt="Repetição 3D sobre o relevo real" loading="lazy" width="540" height="960"><figcaption>Repetição 3D sobre o relevo real.</figcaption></figure>
-    <figure class="shot"><img src="../img/review-charts.webp" alt="Gráficos de altitude, velocidade e subida/descida" loading="lazy" width="540" height="1200"><figcaption>Gráficos com cursor.</figcaption></figure>
-    <figure class="shot"><img src="../img/review-routes.webp" alt="Cartão de percursos XC" loading="lazy" width="540" height="1200"><figcaption>Percursos XC e pontos.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/review-2d.webp" alt="Repetição 2D num mapa de satélite com térmicas numeradas" loading="lazy" width="540" height="1200"><figcaption>Repetição 2D com térmicas numeradas.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/review-3d.webp" alt="Repetição 3D sobre o relevo real" loading="lazy" width="540" height="1200"><figcaption>Repetição 3D sobre o relevo real.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/review-charts.webp" alt="Gráficos de altitude, velocidade e subida/descida" loading="lazy" width="540" height="1200"><figcaption>Gráficos com cursor.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/review-routes.webp" alt="Cartão de percursos XC" loading="lazy" width="540" height="1200"><figcaption>Percursos XC e pontos.</figcaption></figure>
   </div>
 
   <h3 id="replay3d">A vista 3D</h3>
@@ -433,12 +438,12 @@
     <li><b>Página…</b> muda o nome, define vertical ou horizontal, cria uma página nova, duplica a página (até para a outra orientação), move-a para a esquerda ou direita, limpa-a ou apaga-a, ou repõe todas as páginas de origem.</li>
     <li>Toque em <b>Concluído</b>.</li>
   </ol>
-  <figure class="shot"><img src="../img/editor.webp" alt="Editor de páginas com widgets e pegas de redimensionar" loading="lazy" width="540" height="1200"><figcaption>Modo de edição: arrastar para mover, ⤡ para redimensionar.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/editor.webp" alt="Editor de páginas com widgets e pegas de redimensionar" loading="lazy" width="540" height="1200"><figcaption>Modo de edição: arrastar para mover, ⤡ para redimensionar.</figcaption></figure>
   </div>
   <div class="shots three">
-    <figure class="shot"><img src="../img/editor-add.webp" alt="Adicionar widget com pesquisa" loading="lazy" width="540" height="1200"><figcaption>Adicionar widget, com pesquisa.</figcaption></figure>
-    <figure class="shot"><img src="../img/editor-options.webp" alt="Opções de um widget" loading="lazy" width="540" height="1200"><figcaption>Opções do widget.</figcaption></figure>
-    <figure class="shot"><img src="../img/editor-page.webp" alt="Diálogo da página: nome, orientação, nova página, duplicar" loading="lazy" width="540" height="1200"><figcaption>Página: nova, duplicar, orientação.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/editor-add.webp" alt="Adicionar widget com pesquisa" loading="lazy" width="540" height="1200"><figcaption>Adicionar widget, com pesquisa.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/editor-options.webp" alt="Opções de um widget" loading="lazy" width="540" height="1200"><figcaption>Opções do widget.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/editor-page.webp" alt="Diálogo da página: nome, orientação, nova página, duplicar" loading="lazy" width="540" height="1200"><figcaption>Página: nova, duplicar, orientação.</figcaption></figure>
   </div>
 
   <h3 id="widget-list">Todos os widgets</h3>
@@ -473,7 +478,7 @@
     <li><b>Altitude conhecida:</b> na descolagem, escreva a altitude em <em>Altitude conhecida</em> e toque em <em>Calibrar</em>, ou use <em>Calibrar pela altitude GPS atual</em>.</li>
   </ol>
   </div>
-  <figure class="shot"><img src="../img/sensors.webp" alt="Sensores e barómetro: estado do GPS, barómetro, pressão, altitudes, QNH" loading="lazy" width="540" height="1200"><figcaption>Sensores e barómetro.</figcaption></figure>
+  <figure class="shot"><img src="../img/pt/sensors.webp" alt="Sensores e barómetro: estado do GPS, barómetro, pressão, altitudes, QNH" loading="lazy" width="540" height="1200"><figcaption>Sensores e barómetro.</figcaption></figure>
   </div>
 
   <h3 id="bluetooth">Vario e GPS Bluetooth</h3>
@@ -507,9 +512,9 @@
     <tr><td>Cópia de segurança e restauro</td><td>Ficheiro de cópia, restauro, cópias automáticas (<a href="#backup">detalhes</a>)</td></tr>
   </tbody></table></div>
   <div class="shots three">
-    <figure class="shot"><img src="../img/display.webp" alt="Definições do ecrã" loading="lazy" width="540" height="1200"><figcaption>Ecrã.</figcaption></figure>
-    <figure class="shot"><img src="../img/detect.webp" alt="Deteção e gravação do voo" loading="lazy" width="540" height="1200"><figcaption>Deteção e gravação do voo.</figcaption></figure>
-    <figure class="shot"><img src="../img/airspacew.webp" alt="Avisos de espaço aéreo" loading="lazy" width="540" height="1200"><figcaption>Avisos de espaço aéreo.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/display.webp" alt="Definições do ecrã" loading="lazy" width="540" height="1200"><figcaption>Ecrã.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/detect.webp" alt="Deteção e gravação do voo" loading="lazy" width="540" height="1200"><figcaption>Deteção e gravação do voo.</figcaption></figure>
+    <figure class="shot"><img src="../img/pt/airspacew.webp" alt="Avisos de espaço aéreo" loading="lazy" width="540" height="1200"><figcaption>Avisos de espaço aéreo.</figcaption></figure>
   </div>
 
   <h3 id="backup">Cópia de segurança e restauro</h3>
@@ -549,7 +554,7 @@
 
   <h3 id="about">Sobre o XCWay</h3>
   <p>O XCWay é grátis, sem anúncios e sem conta, desenvolvido por João Duarte. Se gosta dele, <em>Pague-me um café</em> no topo do menu (ou um donativo em cripto) ajuda a manter as atualizações. <em>Avaliar</em> e <em>Partilhar a app</em> também estão no menu.</p>
-  <p class="foot">Manual do XCWay · Português · Screenshots do XCWay versão 1.0, com a app em inglês. Dados de mapas © contribuidores do OpenStreetMap, OpenTopoMap, Esri; mapas de térmicas © thermal.kk7.ch; espaço aéreo © openAIP.</p>
+  <p class="foot">Manual do XCWay · Português · Screenshots do XCWay versão 1.0, com a app em português. Dados de mapas © contribuidores do OpenStreetMap, OpenTopoMap, Esri; mapas de térmicas © thermal.kk7.ch; espaço aéreo © openAIP.</p>
 </section>
 </main>
 </div>

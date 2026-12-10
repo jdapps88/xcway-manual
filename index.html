@@ -8,12 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;1,400&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem("xcway-manual-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="manual.css">
 </head>
 <body>
 <header class="top">
   <button class="menu-btn" id="menu-btn" aria-label="Index and search"><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <a class="brand" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0b0d10" stroke="#4fc3f7" stroke-width="2"/><path d="M6 19c4-7 16-7 20 0" fill="none" stroke="#4fc3f7" stroke-width="2.4" stroke-linecap="round"/><path d="M16 9l3 9h-6z" fill="#45d483"/></svg><span>XCWay <span class="bt">user manual</span></span></a>
+  <a class="brand" href="#start"><img src="img/icon.webp" alt="" width="32" height="32"><span>XCWay <span class="bt">user manual</span></span></a>
   <span class="sp"></span>
   <div class="theme" role="group" aria-label="Theme">
     <button type="button" data-t="auto" title="Automatic (like the device)" aria-label="Automatic theme, like the device"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
@@ -57,7 +59,7 @@
       <h2 style="font-size:26px;margin-top:22px">What's in the app</h2>
       <p>The map below shows the eight areas of XCWay. Each one has its own chapter in this manual.</p>
     </div>
-    <figure class="phone land"><img src="img/landscape.webp" alt="XCWay XC Free page in landscape: satellite map, altitude, speed, vario, air traffic radar, sun widget and thermal assistant" width="1000" height="450"><figcaption style="color:#9aa8b6;padding:6px 6px 0">An XCWay page in landscape: map, flight values, air traffic, sun and thermal assistant.</figcaption></figure>
+    <figure class="phone land"><img src="img/en/landscape.webp" alt="XCWay XC Free page in landscape: satellite map, altitude, speed, vario, air traffic radar, sun widget and thermal assistant" width="1000" height="450"><figcaption style="color:#9aa8b6;padding:6px 6px 0">An XCWay page in landscape: map, flight values, air traffic, sun and thermal assistant.</figcaption></figure>
   </div>
 
   <figure class="diagram mm">
@@ -82,6 +84,7 @@
       </g>
     </svg>
     </div>
+    <div class="mob mmc"><div><b>1 · Fly</b><span>Vario and sound, netto, average climb</span><span>Thermal assistant, wind, glide</span></div><div><b>2 · Maps</b><span>Topo, satellite, offline vector maps</span><span>Thermal maps, distance rings</span></div><div><b>3 · Navigate</b><span>Waypoints, go to, routes</span><span>Competition tasks (.xctsk), start gates</span></div><div><b>4 · Stay safe</b><span>Airspace warnings, ADS-B traffic</span><span>Voice, phone call widget, compass</span></div><div><b>5 · Record</b><span>Automatic takeoff and landing</span><span>IGC track log, flights folder</span></div><div><b>6 · Review</b><span>Logbook totals, 2D and 3D replay</span><span>Charts, thermals, XC score</span></div><div><b>7 · Make it yours</b><span>Pages and about 50 widgets</span><span>Themes, units, five languages</span></div><div><b>8 · Data and devices</b><span>Offline data, Bluetooth instruments</span><span>Backup and restore</span></div></div><!--mob-->
     <figcaption>XCWay at a glance: everything the app does, grouped in eight areas.</figcaption>
   </figure>
 </section>
@@ -105,7 +108,7 @@
     <li><b>Choose where flights are kept</b> (optional). <span class="path">Settings → <b>Flights folder</b></span> lets you also save every flight in a folder you choose, for example one synced to a cloud drive.</li>
     <li><b>Check the sound.</b> <span class="path">Settings → <b>Acoustic vario</b></span> → <em>Sound test</em> plays the vario for a climb or sink you choose.</li>
   </ol>
-  <figure class="shot"><img src="img/settings1.webp" alt="Settings list: Pilot and glider, Units, Display, Acoustic vario, Vario and atmosphere, Sensors and barometer, Flight detection and logging, Flights folder, Glider polar, Airspace warnings, Map, Offline data" loading="lazy" width="540" height="1200"><figcaption>Settings: every section has a one-line summary of what it holds.</figcaption></figure>
+  <figure class="shot"><img src="img/en/settings1.webp" alt="Settings list: Pilot and glider, Units, Display, Acoustic vario, Vario and atmosphere, Sensors and barometer, Flight detection and logging, Flights folder, Glider polar, Airspace warnings, Map, Offline data" loading="lazy" width="540" height="1200"><figcaption>Settings: every section has a one-line summary of what it holds.</figcaption></figure>
   </div>
   <div class="tip"><b>Tip</b>Save a backup once everything is set (<span class="path">Settings → <b>Backup &amp; restore</b></span>). On a new phone you get all your settings, pages, waypoints and flights back in one go.</div>
 
@@ -121,16 +124,16 @@
   <h3 id="screen-tour">A tour of the screen</h3>
   <div class="anno">
     <figure class="phone">
-      <img src="img/flight-task.webp" alt="Flight screen in flight during a competition task: next turnpoint Montmin, start time, map with the task, navigation values, altitude, vario and speed" width="540" height="1200">
-      <span class="dot" style="left:56%;top:2.4%">1</span>
-      <span class="dot" style="left:32%;top:7.5%">2</span>
-      <span class="dot" style="left:84%;top:7.5%">3</span>
-      <span class="dot" style="left:40%;top:30%">4</span>
-      <span class="dot" style="left:76%;top:21%">5</span>
-      <span class="dot" style="left:20%;top:59%">6</span>
-      <span class="dot" style="left:74%;top:60%">7</span>
-      <span class="dot" style="left:50%;top:79%">8</span>
-      <span class="dot" style="left:84%;top:95%">9</span>
+      <img src="img/en/flight-task.webp" alt="Flight screen in flight during a competition task: next turnpoint Montmin, start time, map with the task, navigation values, altitude, vario and speed" width="540" height="1200">
+      <span class="dot" style="left:56%;top:2.5%">1</span>
+      <span class="dot" style="left:38%;top:8%">2</span>
+      <span class="dot" style="left:75%;top:7.5%">3</span>
+      <span class="dot" style="left:40%;top:50%">4</span>
+      <span class="dot" style="left:78%;top:37%">5</span>
+      <span class="dot" style="left:49.5%;top:19.5%">6</span>
+      <span class="dot" style="left:94%;top:14%">7</span>
+      <span class="dot" style="left:33.5%;top:88.5%">8</span>
+      <span class="dot" style="left:92%;top:93%">9</span>
     </figure>
     <ol class="legend">
       <li><span><b>Status bar.</b> GPS satellites, barometer source (internal or a Bluetooth instrument), flight state (<em>NOT STARTED</em>, <em>WAITING FOR TAKEOFF</em>, <em>● REC</em>, <em>LANDED</em>) and flight time.</span></li>
@@ -148,10 +151,11 @@
   <h3 id="menu">The menu</h3>
   <p>Tap <span class="k">☰</span> to open the menu. It is grouped in <em>Flight</em>, <em>Navigation</em>, <em>Pages</em> and <em>Setup</em>. In flight it changes to show what you need then: <em>End flight now</em>, <em>Back to takeoff</em>, <em>Skip to next turnpoint</em>, <em>Back to previous turnpoint</em> and <em>Stop navigation</em>.</p>
   <div class="shots three">
-    <figure class="shot"><img src="img/menu1.webp" alt="Menu on the ground: Start flight, Track logs and flight review, Waypoints and routes, Compass, Competition task" loading="lazy" width="540" height="1200"><figcaption>On the ground.</figcaption></figure>
-    <figure class="shot"><img src="img/menu2.webp" alt="Lower part of the menu: Pages, Edit pages and widgets, Settings, Rate and review, Share the app, About, Exit XCWay" loading="lazy" width="540" height="1200"><figcaption>Pages and Setup further down.</figcaption></figure>
-    <figure class="shot"><img src="img/menu-inflight.webp" alt="Menu in flight: End flight now, Back to takeoff, Skip to next turnpoint, Back to previous turnpoint, Stop navigation" loading="lazy" width="540" height="1200"><figcaption>In flight.</figcaption></figure>
+    <figure class="shot"><img src="img/en/menu1.webp" alt="Menu on the ground: Start flight, Track logs and flight review, Waypoints and routes, Compass, Competition task" loading="lazy" width="540" height="1200"><figcaption>On the ground.</figcaption></figure>
+    <figure class="shot"><img src="img/en/menu2.webp" alt="Lower part of the menu: Pages, Edit pages and widgets, Settings, Rate and review, Share the app, About, Exit XCWay" loading="lazy" width="540" height="1200"><figcaption>Pages and Setup further down.</figcaption></figure>
+    <figure class="shot"><img src="img/en/menu-inflight.webp" alt="Menu in flight: End flight now, Back to takeoff, Skip to next turnpoint, Back to previous turnpoint, Stop navigation" loading="lazy" width="540" height="1200"><figcaption>In flight.</figcaption></figure>
   </div>
+  <p><em>Manual</em>, in <em>Setup</em> right after <em>Settings</em>, opens this manual in the browser.</p>
   <p><em>Exit XCWay</em> at the end of the menu stops recording, sensors and sound. Leaving the app with the Android back or home button does not stop a flight.</p>
 
   <h3 id="pages">Switching pages</h3>
@@ -191,6 +195,7 @@
       </g>
     </svg>
     </div>
+    <div class="mob flow"><ol><li class="s">Not started</li><li class="e">Menu → Start flight</li><li class="s w">Waiting for takeoff</li><li class="e">faster than takeoff speed for 5 s</li><li class="s c">Flying <em>● REC</em></li><li class="e">stopped for 30 s, or End flight now</li><li class="s">Landing detected<small>message on screen</small></li></ol><div class="outs"><span class="g">Save flight</span><span class="r">Discard flight</span><span>Continue flying</span></div><p>Start recording now (hike &amp; fly): no waiting</p></div><!--mob-->
     <figcaption>A flight from start to logbook. Speeds and times are the defaults, and you can change them in Settings → Flight detection &amp; logging.</figcaption>
   </figure>
 
@@ -202,7 +207,7 @@
     <li>Take off. When you are faster than the takeoff speed (12 km/h by default) for 5 seconds, the flight starts: the status bar shows <em>● REC</em> and the flight time runs. With voice on, the app says so.</li>
     <li>Fly. You can switch the screen off or use other apps: recording carries on.</li>
   </ol>
-  <figure class="shot"><img src="img/menu-waiting.webp" alt="Menu while waiting for takeoff: Start recording now, Stop waiting for takeoff" loading="lazy" width="540" height="1200"><figcaption>While waiting: start now, or stop waiting.</figcaption></figure>
+  <figure class="shot"><img src="img/en/menu-waiting.webp" alt="Menu while waiting for takeoff: Start recording now, Stop waiting for takeoff" loading="lazy" width="540" height="1200"><figcaption>While waiting: start now, or stop waiting.</figcaption></figure>
   </div>
   <p>Opening the app or driving home never starts a flight by itself: it starts only after <em>Start flight</em>. If you want XCWay to always wait for a takeoff, set <span class="path">Settings → Flight detection &amp; logging → <b>Wait for takeoff</b></span> to <em>Always</em>.</p>
 
@@ -230,7 +235,7 @@
   <p>The <b>Thermal assistant</b> widget draws your last circles around you, coloured by climb, so you can see where the core is and move into it. It allows for wind drift, keeps the core where you found it, and zooms by itself (it zooms out at once when needed and back in slowly, so the picture doesn't jump). The ring size can be fixed in the widget options.</p>
   <p>Every thermal you climb stays on the flight map at its core, as a dot coloured and sized by its average climb: pale yellow for weak, green, then teal for strong. From zoom 12 the climb is written next to it. Tap a dot to see the height gained, the climb and how long ago you left it. Turn the dots on or off in each map's <span class="k">◫</span> menu.</p>
   <p><b>Wind</b> is worked out from your ground speed while you circle. It shows in the <em>Wind speed</em>, <em>Wind direction</em> and <em>Wind arrow</em> widgets.</p>
-  <figure class="wide" style="max-width:420px"><img src="img/store-thermals.webp" alt="Thermal probability map from thermal.kk7.ch on the flight map" loading="lazy" width="540" height="960"><figcaption>Thermal maps from thermal.kk7.ch on the flight map.</figcaption></figure>
+  <figure class="wide" style="max-width:420px"><img src="img/en/thermals.webp" alt="Thermal probability map from thermal.kk7.ch on the flight map" loading="lazy" width="540" height="1200"><figcaption>Thermal maps from thermal.kk7.ch on the flight map.</figcaption></figure>
 </section>
 
 <!-- ============ 5 MAPS ============ -->
@@ -272,9 +277,9 @@
   <h2>Waypoints, routes and go to</h2>
   <p class="lead"><span class="path">☰ → Navigation → <b>Waypoints &amp; routes</b></span> has three tabs: <em>Map</em>, <em>List</em> and <em>Routes</em>. Waypoints are kept in lists, for example one per flying site.</p>
   <div class="shots three">
-    <figure class="shot"><img src="img/waypoints-map.webp" alt="Waypoints map tab with Add here, My position and Plan a route buttons" loading="lazy" width="540" height="1200"><figcaption>Map: long press to create a waypoint.</figcaption></figure>
-    <figure class="shot"><img src="img/waypoints-list.webp" alt="Waypoint list sorted by distance, each with a Go to button" loading="lazy" width="540" height="1200"><figcaption>List: sort, search, Go to.</figcaption></figure>
-    <figure class="shot"><img src="img/waypoints-routes.webp" alt="Routes tab with a saved route and Fly, Edit, Reverse, Delete buttons" loading="lazy" width="540" height="1200"><figcaption>Routes: fly, edit, reverse.</figcaption></figure>
+    <figure class="shot"><img src="img/en/waypoints-map.webp" alt="Waypoints map tab with Add here, My position and Plan a route buttons" loading="lazy" width="540" height="1200"><figcaption>Map: long press to create a waypoint.</figcaption></figure>
+    <figure class="shot"><img src="img/en/waypoints-list.webp" alt="Waypoint list sorted by distance, each with a Go to button" loading="lazy" width="540" height="1200"><figcaption>List: sort, search, Go to.</figcaption></figure>
+    <figure class="shot"><img src="img/en/waypoints-routes.webp" alt="Routes tab with a saved route and Fly, Edit, Reverse, Delete buttons" loading="lazy" width="540" height="1200"><figcaption>Routes: fly, edit, reverse.</figcaption></figure>
   </div>
 
   <h3 id="waypoints">Add and import waypoints</h3>
@@ -306,9 +311,9 @@
   <h3 id="task-import">Load the day's task</h3>
   <p>Open <span class="path">☰ → Navigation → <b>Competition task</b></span>. The quickest way is <b>Import</b> with the <code>.xctsk</code> file the organisers publish (or that a friend shares). You can also build it by hand, below. When it is ready tap <b>Activate task</b>. The navigation widgets and the map then follow the task.</p>
   <div class="shots three">
-    <figure class="shot"><img src="img/task.webp" alt="Competition task with turnpoints Forclaz, Montmin, Dents de Lanfon, each with type buttons TO, SSS, TP, ESS, Goal and a radius" loading="lazy" width="540" height="1200"><figcaption>Turnpoints with type and radius.</figcaption></figure>
-    <figure class="shot"><img src="img/start-gates.webp" alt="Start SSS race or elapsed time, enter or exit, start gates 12:00 12:15 12:30, goal cylinder or line, task deadline 17:00" loading="lazy" width="540" height="1200"><figcaption>Start gates, goal and deadline.</figcaption></figure>
-    <figure class="shot"><img src="img/saved-tasks.webp" alt="Saved tasks in a list called Annecy Open, with Reload, Load, share, rename and delete" loading="lazy" width="540" height="1200"><figcaption>Saved tasks, one list per competition.</figcaption></figure>
+    <figure class="shot"><img src="img/en/task.webp" alt="Competition task with turnpoints Forclaz, Montmin, Dents de Lanfon, each with type buttons TO, SSS, TP, ESS, Goal and a radius" loading="lazy" width="540" height="1200"><figcaption>Turnpoints with type and radius.</figcaption></figure>
+    <figure class="shot"><img src="img/en/start-gates.webp" alt="Start SSS race or elapsed time, enter or exit, start gates 12:00 12:15 12:30, goal cylinder or line, task deadline 17:00" loading="lazy" width="540" height="1200"><figcaption>Start gates, goal and deadline.</figcaption></figure>
+    <figure class="shot"><img src="img/en/saved-tasks.webp" alt="Saved tasks in a list called Annecy Open, with Reload, Load, share, rename and delete" loading="lazy" width="540" height="1200"><figcaption>Saved tasks, one list per competition.</figcaption></figure>
   </div>
 
   <h3 id="task-build">Build a task by hand</h3>
@@ -372,7 +377,7 @@
     <li>Your coordinates, with <b>Copy</b> and <b>Share</b> (with a Google Maps link): handy to send to the retrieve driver.</li>
   </ul>
   </div>
-  <figure class="shot"><img src="img/compass.webp" alt="Compass with heading, sun, sunrise and sunset symbols, field strength and coordinates" loading="lazy" width="540" height="1200"><figcaption>Compass with sun, sunrise and sunset.</figcaption></figure>
+  <figure class="shot"><img src="img/en/compass.webp" alt="Compass with heading, sun, sunrise and sunset symbols, field strength and coordinates" loading="lazy" width="540" height="1200"><figcaption>Compass with sun, sunrise and sunset.</figcaption></figure>
   </div>
 </section>
 
@@ -388,7 +393,7 @@
   <p>Below are the flights. <em>Sort by</em> date, distance flown or other values, highest or lowest first. Each row shows the date, duration, takeoff place, file name, distance and maximum altitude.</p>
   <p><b>Import</b> (top right) adds <code>.igc</code> files from other instruments. You can also open any <code>.igc</code> file on the phone with <em>Open with XCWay</em>.</p>
   </div>
-  <figure class="shot"><img src="img/logbook.webp" alt="Track logs with totals: 20 flights, 21 h 40 m airtime, 943 km, longest 4 h 06 m, farthest 194 km, highest 3676 m, 10 takeoff sites" loading="lazy" width="540" height="1200"><figcaption>Logbook totals and flights.</figcaption></figure>
+  <figure class="shot"><img src="img/en/logbook.webp" alt="Track logs with totals: 20 flights, 21 h 40 m airtime, 943 km, longest 4 h 06 m, farthest 194 km, highest 3676 m, 10 takeoff sites" loading="lazy" width="540" height="1200"><figcaption>Logbook totals and flights.</figcaption></figure>
   </div>
 
   <h3 id="flight-review">Reviewing a flight</h3>
@@ -401,10 +406,10 @@
     <li><b>Thermals:</b> every climb with its time, height gained, average climb and duration.</li>
   </ul>
   <div class="shots">
-    <figure class="shot"><img src="img/review-2d.webp" alt="2D replay on satellite map with numbered thermals and playback values" loading="lazy" width="540" height="1200"><figcaption>2D replay with numbered thermals.</figcaption></figure>
-    <figure class="shot"><img src="img/store-3d.webp" alt="3D replay of a flight over real terrain with a height curtain" loading="lazy" width="540" height="960"><figcaption>3D replay over real terrain.</figcaption></figure>
-    <figure class="shot"><img src="img/review-charts.webp" alt="Altitude, ground speed and lift/sink charts" loading="lazy" width="540" height="1200"><figcaption>Charts with a scrubbing cursor.</figcaption></figure>
-    <figure class="shot"><img src="img/review-routes.webp" alt="Routes card with straight distance, distance over 3 turnpoints, flat and FAI triangle" loading="lazy" width="540" height="1200"><figcaption>XC routes and points.</figcaption></figure>
+    <figure class="shot"><img src="img/en/review-2d.webp" alt="2D replay on satellite map with numbered thermals and playback values" loading="lazy" width="540" height="1200"><figcaption>2D replay with numbered thermals.</figcaption></figure>
+    <figure class="shot"><img src="img/en/review-3d.webp" alt="3D replay of a flight over real terrain with a height curtain" loading="lazy" width="540" height="1200"><figcaption>3D replay over real terrain.</figcaption></figure>
+    <figure class="shot"><img src="img/en/review-charts.webp" alt="Altitude, ground speed and lift/sink charts" loading="lazy" width="540" height="1200"><figcaption>Charts with a scrubbing cursor.</figcaption></figure>
+    <figure class="shot"><img src="img/en/review-routes.webp" alt="Routes card with straight distance, distance over 3 turnpoints, flat and FAI triangle" loading="lazy" width="540" height="1200"><figcaption>XC routes and points.</figcaption></figure>
   </div>
 
   <h3 id="replay3d">The 3D view</h3>
@@ -434,12 +439,12 @@
     <li><b>Page…</b> renames the page, sets portrait or landscape, creates a new page, duplicates the page (even into the other orientation), moves it left or right, clears or deletes it, or resets all pages to the defaults.</li>
     <li>Tap <b>Done</b>.</li>
   </ol>
-  <figure class="shot"><img src="img/editor.webp" alt="Page editor: widgets outlined with resize handles, toolbar with plus, Layers, Page and Done" loading="lazy" width="540" height="1200"><figcaption>Edit mode: drag to move, ⤡ to resize.</figcaption></figure>
+  <figure class="shot"><img src="img/en/editor.webp" alt="Page editor: widgets outlined with resize handles, toolbar with plus, Layers, Page and Done" loading="lazy" width="540" height="1200"><figcaption>Edit mode: drag to move, ⤡ to resize.</figcaption></figure>
   </div>
   <div class="shots three">
-    <figure class="shot"><img src="img/editor-add.webp" alt="Add widget dialog with search and Altitude group" loading="lazy" width="540" height="1200"><figcaption>Add widget, with search.</figcaption></figure>
-    <figure class="shot"><img src="img/editor-options.webp" alt="Widget options: text colour, background colour, opacity, font size, layer order" loading="lazy" width="540" height="1200"><figcaption>Widget options.</figcaption></figure>
-    <figure class="shot"><img src="img/editor-page.webp" alt="Page dialog: rename, orientation, new page, duplicate page" loading="lazy" width="540" height="1200"><figcaption>Page: new, duplicate, orientation.</figcaption></figure>
+    <figure class="shot"><img src="img/en/editor-add.webp" alt="Add widget dialog with search and Altitude group" loading="lazy" width="540" height="1200"><figcaption>Add widget, with search.</figcaption></figure>
+    <figure class="shot"><img src="img/en/editor-options.webp" alt="Widget options: text colour, background colour, opacity, font size, layer order" loading="lazy" width="540" height="1200"><figcaption>Widget options.</figcaption></figure>
+    <figure class="shot"><img src="img/en/editor-page.webp" alt="Page dialog: rename, orientation, new page, duplicate page" loading="lazy" width="540" height="1200"><figcaption>Page: new, duplicate, orientation.</figcaption></figure>
   </div>
 
   <h3 id="widget-list">All widgets</h3>
@@ -474,7 +479,7 @@
     <li><b>Known altitude:</b> on launch, type the takeoff altitude in <em>Known altitude</em> and tap <em>Calibrate</em>, or use <em>Calibrate to current GPS altitude</em>.</li>
   </ol>
   </div>
-  <figure class="shot"><img src="img/sensors.webp" alt="Sensors and barometer: GPS status, phone barometer, pressure, altitudes, QNH, set QNH and calibrate" loading="lazy" width="540" height="1200"><figcaption>Sensors &amp; barometer.</figcaption></figure>
+  <figure class="shot"><img src="img/en/sensors.webp" alt="Sensors and barometer: GPS status, phone barometer, pressure, altitudes, QNH, set QNH and calibrate" loading="lazy" width="540" height="1200"><figcaption>Sensors &amp; barometer.</figcaption></figure>
   </div>
 
   <h3 id="bluetooth">Bluetooth vario and GPS</h3>
@@ -508,9 +513,9 @@
     <tr><td>Backup &amp; restore</td><td>Backup file, restore, automatic backups (<a href="#backup">details</a>)</td></tr>
   </tbody></table></div>
   <div class="shots three">
-    <figure class="shot"><img src="img/display.webp" alt="Display settings: language, theme, time zone, keep screen on, menu button opacity" loading="lazy" width="540" height="1200"><figcaption>Display.</figcaption></figure>
-    <figure class="shot"><img src="img/detect.webp" alt="Flight detection and logging: takeoff automatic or manual, wait for takeoff, takeoff speed, landing" loading="lazy" width="540" height="1200"><figcaption>Flight detection &amp; logging.</figcaption></figure>
-    <figure class="shot"><img src="img/airspacew.webp" alt="Airspace warnings settings" loading="lazy" width="540" height="1200"><figcaption>Airspace warnings.</figcaption></figure>
+    <figure class="shot"><img src="img/en/display.webp" alt="Display settings: language, theme, time zone, keep screen on, menu button opacity" loading="lazy" width="540" height="1200"><figcaption>Display.</figcaption></figure>
+    <figure class="shot"><img src="img/en/detect.webp" alt="Flight detection and logging: takeoff automatic or manual, wait for takeoff, takeoff speed, landing" loading="lazy" width="540" height="1200"><figcaption>Flight detection &amp; logging.</figcaption></figure>
+    <figure class="shot"><img src="img/en/airspacew.webp" alt="Airspace warnings settings" loading="lazy" width="540" height="1200"><figcaption>Airspace warnings.</figcaption></figure>
   </div>
 
   <h3 id="backup">Backup and restore</h3>

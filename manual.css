@@ -28,7 +28,7 @@ kbd,.k{font:600 14px/1 Barlow,sans-serif;background:var(--panel2);border:1px sol
 /* top bar */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px max(16px,2vw);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .brand{font-size:22px;font-weight:700;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand svg{width:30px;height:30px}
+.brand svg,.brand img{width:32px;height:32px;border-radius:8px}
 .top .sp{flex:1}
 .top select{font:16px Barlow,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px}
 .menu-btn{display:none;padding:0;place-items:center;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px}
@@ -162,3 +162,37 @@ table{font-size:14px}
 .theme button[aria-pressed=true]{background:var(--bg);color:var(--sky);box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 @media(max-width:600px){.brand{font-size:18px}.brand .bt{display:none}.top{gap:8px}.theme button{width:36px}.top select{max-width:118px}}
+
+/* phone: text uses the whole width, small even margins; diagrams become text that fits the screen */
+.mob{display:none}
+.mmc{display:grid;gap:8px}
+.mmc div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 12px;line-height:1.4}
+.mmc b{display:block;color:var(--sky);font-family:"Barlow Semi Condensed",sans-serif;font-size:17px}
+.mmc span{display:block;font-size:15px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;justify-items:center;gap:0}
+.flow li.s{width:100%;text-align:center;font-weight:600;padding:10px 12px;border-radius:12px;background:var(--bg);border:1.5px solid var(--line)}
+.flow li.s.w{border-color:var(--warn)}.flow li.s.c{border-color:var(--climb);border-width:2.5px}
+.flow li.s em{font-style:normal;color:var(--sink);margin-left:6px}
+.flow li.s small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.flow li.e{position:relative;font-size:14.5px;color:var(--soft);text-align:center;padding:8px 12px 18px;line-height:1.35}
+.flow li.e::after{content:"";position:absolute;left:50%;bottom:4px;transform:translateX(-50%);border:7px solid transparent;border-top:9px solid currentColor;border-bottom:0}
+.flow .outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.flow .outs span{text-align:center;font-weight:600;font-size:14.5px;padding:8px 6px;border-radius:10px;border:2px solid var(--line);line-height:1.3}
+.flow .outs .g{border-color:var(--climb)}.flow .outs .r{border-color:var(--sink)}
+.flow p{margin:12px 0 0;font-size:14.5px;color:var(--soft);text-align:center}
+@media(max-width:600px){
+.diagram .scroll{display:none}.mob{display:block}
+.diagram{padding:12px;border-radius:14px}
+main{padding:0 14px 32px}
+section.ch{padding-top:26px;margin-top:26px}
+.hero{padding-top:16px;gap:18px}
+h3{margin-top:26px}
+.lead{font-size:17.5px}
+.path{white-space:normal}
+ol.steps>li{padding-left:44px}
+.top{padding:8px 10px}
+.note,.tip,.warn{padding:10px 13px}
+.anno{gap:14px}
+.foot{margin-top:36px;padding-bottom:8px}
+}
+@media(max-width:420px){.brand>span{display:none}.top select{max-width:104px;padding:8px 6px}}
